@@ -4,7 +4,7 @@
    "id": "step1",
    "q": "Step 1. How to add a customer",
    "short": "An order in Simple Bake is always made for a customer, so we start there. Only the name is required.",
-   "where": "1. Bottom menu → “Customers”.\n2. The green “+”.\n3. Enter the “Name”. It must not repeat another customer’s name: the app warns you if it already exists.\n4. “Legal entity type (for invoices)”: “Individual” (the default) or “Company”.\n5. Optional: “Preferred contact method”, Email, “Discount (%)”, “Notes” (allergies, special conditions).\n6. “Save” (at the top of the card).",
+   "where": "1. Bottom menu → “Customers”.\n2. The green “+”.\n3. Enter the “Name”. It must not repeat another customer’s name: the app warns you if it already exists.\n4. The switch above the fields: “Individual” (the default) or “Legal entity” (needed for invoices).\n5. Optional: “Preferred contact method”, Email, “Discount (%)”, “Notes” (allergies, special conditions).\n6. “Save” (at the top of the card).",
    "important": "— The discount is filled into this customer’s orders automatically; you can change it in the order.\n— If you leave without saving, the app asks “This new card hasn't been saved. Save what you entered?”: “Save” / “Don't save” / “Stay”. An empty card closes without a question.\n— The “Details and VAT” block (address, registration number, VAT code, “Payment term, days”) is needed for invoices to companies; you can fill it in later. If no term is set, companies pay in 7 days and individuals on the order day.\n— You can also add a customer right from an order with “+ New customer”.",
    "plan": "Any",
    "added": "938"
