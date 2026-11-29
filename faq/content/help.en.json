@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "first",
+      "q": "Where to start if something does not work",
+      "short": "Most often it helps to check the internet and restart the app. If not, write to support.",
+      "where": "Settings → Team & Access → Sign out; support: Settings → About Simple Bake → Contact Us.",
+      "important": "— 1. Check the internet: the app saves data on the server.\n— 2. Close the app completely and open it again. This also picks up a new version.\n— 3. Tap Sign out and sign in again. Your data is on the server and will not disappear.\n— 4. If that did not help, write to support and describe what happens (see How to contact support).\n— A feature you do not have may be locked by the plan: next to it it says On the Full plan.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "connection",
+      "q": "“Check your connection”: do you need the internet",
+      "short": "Saving needs the internet. If the app says to check your connection, the entry was not saved: repeat it when the connection is back.",
+      "where": "The message appears when saving, creating and deleting.",
+      "important": "— Data is stored on the server, so changes are saved only when you are online.\n— For a fast start the app shows a snapshot of the latest data from the device and quietly refreshes it in the background.\n— The FAQ and the privacy policy also open only with the internet.\n— After repeating, check that the entry appears in the list.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "update",
+      "q": "How the app updates",
+      "short": "A new version downloads by itself and turns on at a convenient moment, when you are not typing.",
+      "where": "The version is shown in Settings → About Simple Bake.",
+      "important": "— When the update is ready, the screen shows Updating Simple Bake… and the app restarts.\n— The update does not start while you are entering data.\n— If the app seems old, close it completely and open it again.\n— Mention the version in your letter to support.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "contact",
+      "q": "How to contact support and what to include",
+      "short": "Open Contact Us, describe the problem and send: your mail app opens with a ready letter.",
+      "where": "Settings → About Simple Bake → Contact Us.",
+      "important": "— Type your message and tap Send. Your mail app opens with a letter to simplebake.support@gmail.com. You must send the letter yourself.\n— Say what you were doing, what you expected and what happened.\n— Include the error text. At the end of some messages it is in square brackets.\n— Add the app version and the bakery name.\n— If the letter does not open, write to this address from any mail app.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "topic",
+      "q": "Where to look for an answer by topic",
+      "short": "The main topics are covered in other sections of the FAQ.",
+      "where": "Settings → About Simple Bake → FAQ.",
+      "important": "— Payment, subscription, order limit: the Plans section.\n— Registration, sign-in, emails, installation: the Getting started section.\n— Backups, trash, data reset, account deletion: the Data and security section.\n— Push notifications, activity log, company details: the Settings section.\n— Employee permissions: the Team section.",
+      "plan": "Any",
+      "added": "999"
+    }
+  ]
+}
