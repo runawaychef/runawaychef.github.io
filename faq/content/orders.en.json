@@ -1,0 +1,94 @@
+{
+ "items": [
+  {
+   "id": "screen",
+   "q": "What the “Orders” screen shows",
+   "short": "Each order is a card. The colour of the strip on the left shows payment, not the order status; the status is on the button on the right.",
+   "where": "Bottom menu → “Orders”.",
+   "important": "— Strip: dark red “Overdue”, terracotta “Unpaid”, yellow “Partially Paid”, green “Paid”.\n— The status button on the card: tap it to change the status without opening the order.\n— List sections: “Accepted”, “In Progress”, “Completed”. Completed orders are shown compactly.\n— The envelope icon on a card means the document has already been sent to the customer (grey — sent, blue — delivered, red — not delivered or marked as spam). Tap it for details.\n— The order's note is visible on the card.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "cancel-vs-delete",
+   "q": "How cancelling an order differs from deleting it",
+   "short": "You can delete an order that has no payments. If the customer backed out, especially after paying, cancel the order: it stays in the history, and you decide what happens to the money and the stock.",
+   "where": "Delete: swipe the card left → “Delete”, or the “Delete” button at the top of the order. Cancel: bottom of a saved order → “Cancel order”. Both need the delete permission.",
+   "important": "— A deleted order goes to the trash for 30 days and can be brought back (“Restore order”). A cancellation cannot be undone.\n— Payments: an order with payment records cannot be deleted. It can be cancelled: the app asks what to do with the money (“Refund”, “To customer credit” or “Keep the deposit”).\n— Stock: in both cases, if products were written off for the order, you choose to return them to stock or keep them written off (their cost is recorded as a loss).\n— Where you see it: a deleted order only in the trash (Settings → “Deleted Orders”). A cancelled order stays in the app: in the “Payment” filter → “Cancelled” and in the customer card. You can open and copy it, not change it.\n— Statistics, debts, “Unpaid”, awaiting payment: neither a deleted nor a cancelled order is counted. A retained deposit is not counted in the statistics revenue, but it is visible in “Documents” → “Paid”.\n— Invoice and delivery note: for a deleted order they stay in “Documents” marked “Order deleted”, for a cancelled one marked “Order cancelled”. This does not void the invoice and nothing is sent to the customer: if the customer already has it, let them know yourself.\n— Free plan: a cancelled order keeps taking a place in the order limit, a deleted one does not.\n— An order in a consolidated invoice: first cancel the consolidated invoice itself.\n— How to choose: the order was created by mistake and no money came in — delete it. A payment was entered by mistake — delete the payment in the order, then the order. The customer backed out — cancel it.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "statuses",
+   "q": "Order statuses",
+   "short": "An order goes through three statuses: “Accepted”, “In Progress”, “Completed”.",
+   "where": "Tap the status button on the order card, or open the order and choose “Status”.",
+   "important": "— An order moves to “In Progress” by itself when its date comes, even if it says “Accepted”. You move it to “Completed” yourself.\n— Products are written off from stock not by status but right when you add an item to the order. Changing the status does not change the stock.\n— In the “By invoice” payment mode, when you mark a customer's order “Completed” and there is no document yet, the app may offer to issue one.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "filters",
+   "q": "Filters, table and calendar",
+   "short": "You can filter the order list by customer, period, staff and payment, show it as a table, or pick a day in the calendar.",
+   "where": "Icons above the list.\n1. On the left, four filters: customers (select several and tap “Done”), “Period” (“All time”, “This week”, “This month”, “From – To”), “Staff”, “Payment” (“Unpaid”, “Partially Paid”, “Paid”, “Overdue”, “No invoice”, “Cancelled”).\n2. On the right: “Cards” or “Table”, and a calendar next to it. In the calendar each day shows the number of orders; tap a day to show only that day.",
+   "important": "— An active filter is highlighted. Filters work together and the same way for cards and the table.\n— When at least one filter is on, a strip appears above the list: how many orders and items are selected and their total (without and with VAT). Tap it to see the breakdown by item.\n— Table: orders by week, with a total under each week. The coloured dot by the date: red — accepted, yellow — in progress, green — completed. Tap the payment badge on the right to enter a payment; tap a row to open the order.\n— “Cancelled” appears in the “Payment” filter only if there are cancelled orders.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "card",
+   "q": "What is in the order card",
+   "short": "The card has a header, items, totals, payment and documents. Changes to a saved order are saved automatically.",
+   "where": "Tap an order in the list.\n1. The header opens collapsed: customer, date, status, comment and the customer's advance, if there is one. “Details” opens all the fields, “Collapse” folds it back.\n2. Fields: “Customer”, “Date”, “Status”, “Discount (%)”, “Staff”, “Pay by”, “Order Notes”. A VAT payer also has “VAT Exempt for This Order”.\n3. Items: tap a row to change the product, quantity or price. The bin icon on a row is visible with the delete permission.\n4. At the bottom: “Total Items”, “Items Total”, discount, VAT (for a VAT payer), “Total due”.",
+   "important": "— A new, not yet saved order is fully open. While it is a draft it has no payment or documents: “Payment and documents appear after you save the order.”\n— Cost and profit are visible if the employee has access to costs.\n— The “Customer Card” button opens the customer, and “Back” returns to this same order.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "edit",
+   "q": "How to change an order and what happens to the stock",
+   "short": "You can change and delete items. The app puts the stock in order by itself or asks you.",
+   "where": "Open the order → tap an item (change) or the bin icon on the item (delete).",
+   "important": "— Replacing a product and reducing the quantity return ingredients to stock automatically.\n— Deleting an item from a saved order that had write-offs: the question “Delete and return to stock” or “Delete, keep written off”. A new, not yet saved order has no such question.\n— If the order has a payment or a document, a warning appears before deleting an item and before an edit that changes the total. The last item of such an order cannot be deleted, only changed. Packaging is not subject to this ban.\n— An issued document does not change by itself. After you edit a sent order, a golden line appears in the card: “The order was changed after it was sent…”: send the document to the customer again, the number stays the same.\n— If there are not enough ingredients and you are on the Full plan, the app warns you (see “Quick start”).",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "copy",
+   "q": "How to copy an order",
+   "short": "A copy is a new order with the same customer, discount, items and prices, dated today.",
+   "where": "Swipe the card left → “Copy”. Any order can be copied, including a completed one.",
+   "important": "— The copy is a draft with the status “Accepted”. Check the customer and the date and tap “Save order”: only then does the copy get its number.\n— If you leave without saving, the app asks whether to save the copy.\n— An order of an archived customer cannot be copied: restore the customer first.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "trash",
+   "q": "How to delete an order and bring it back from the trash",
+   "short": "An order without payments can be deleted to the trash and brought back within 30 days.",
+   "where": "1. Delete: swipe the card left → “Delete”, or “Delete” at the top of the open order (the delete permission is needed). A completed order has no “Delete” swipe, delete it from its card.\n2. Trash: Settings → “Deleted Orders”. Tap an order: “Restore order” or “Delete forever”.",
+   "important": "— An order without payment records can be deleted in any status. With a payment it cannot: the app names the reason.\n— An order with an invoice or delivery note (and no payment) can be moved to the trash and restored, but it is never erased for good: it carries the mark “Kept: it has invoice #…”.\n— An order stays in the trash for 30 days, then, if it has no payments or documents, it is erased by itself.\n— A restored order writes products and packaging off from stock again. If that fails, the app tells you: check the stock with an inventory count.\n— For how deleting differs from cancelling, see the item “How cancelling an order differs from deleting it”.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "cancel",
+   "q": "How to cancel an order",
+   "short": "Cancelling closes an order the customer backed out of: you decide what to do with the money and the stock.",
+   "where": "Open a saved order → “Cancel order” at the bottom (the delete permission is needed).\n1. If the order had payments, for the amount choose “Refund” (and how you return the money), “To customer credit” (the order needs a customer) or “Keep the deposit”. You can split the amount (“Split the amount”).\n2. If products were written off for the order: “Return to stock” or “Keep written off”.\n3. “Next”: check the summary window and confirm.",
+   "important": "— A cancellation cannot be undone.\n— You can find a cancelled order in the “Payment” filter → “Cancelled” and in the customer card, open and copy it, but not change it.\n— For a detailed comparison with deleting, see the item “How cancelling an order differs from deleting it”.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "from-order",
+   "q": "Payment and documents from an order",
+   "short": "You can record a payment and issue a document right from the order or from the list.",
+   "where": "In the order card: the “Payment” block, the “+ Add payment” button and the “Prepare and send document” button. In the list: swipe the card right → “Pay” and “Send”.",
+   "important": "— For details on payment, invoices and delivery notes, see the “Documents and payment” section.\n— The buttons appear once the order is saved.",
+   "plan": "Any",
+   "added": "999"
+  }
+ ]
+}

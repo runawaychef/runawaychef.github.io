@@ -6,6 +6,22 @@
   },
   "items": [
    {
+    "build": "989",
+    "tag": {
+     "ru": "Заказы",
+     "en": "Orders"
+    },
+    "title": {
+     "ru": "Отмена заказа и новые правила удаления",
+     "en": "Order cancellation and new deletion rules"
+    },
+    "text": {
+     "ru": "Появилась кнопка «Отменить заказ»: деньги можно вернуть, перенести в аванс или удержать, склад вернуть или оставить списанным. Удалить можно только заказ без оплат. Подробнее в разделе «Заказы».",
+     "en": "A new “Cancel order” button: money can be refunded, moved to the customer's credit or kept, and stock returned or kept written off. Only an order without payments can be deleted. See the “Orders” section for details."
+    },
+    "section": "orders"
+   },
+   {
     "build": "999",
     "tag": {
      "ru": "Клиенты",

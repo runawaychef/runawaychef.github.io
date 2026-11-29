@@ -54,14 +54,14 @@
  {
   "id": "orders",
   "order": 4,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Заказы",
    "en": "Orders"
   },
   "desc": {
-   "ru": "создание заказа, статусы, оплата, упаковка в заказе",
-   "en": "creating an order, statuses, payment, packaging in the order"
+   "ru": "экран заказов, статусы, фильтры и таблица, карточка заказа, копия, корзина, отмена и удаление",
+   "en": "orders screen, statuses, filters and table, order card, copy, trash, cancelling and deleting"
   }
  },
  {
