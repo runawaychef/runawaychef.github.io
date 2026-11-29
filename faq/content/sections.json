@@ -106,14 +106,14 @@
  {
   "id": "dashboard",
   "order": 8,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Главный экран",
    "en": "Home screen"
   },
   "desc": {
-   "ru": "что показано на главном экране и как им пользоваться",
-   "en": "what the home screen shows and how to use it"
+   "ru": "плитки главного экрана: принятые, сегодня и завтра, склад, неоплаченное, выручка, полоска с особыми датами",
+   "en": "home screen tiles: accepted, today and tomorrow, stock, unpaid, revenue, the special dates strip"
   }
  },
  {

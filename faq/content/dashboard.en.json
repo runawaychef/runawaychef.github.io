@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "overview",
+      "q": "What's on the home screen and how to get back",
+      "short": "A summary for today: six tiles and a strip above them. Tap a tile to jump to the right section.",
+      "where": "Tap the logo at the top of the screen.",
+      "important": "— Tiles: Accepted, Today, Stock control, Tomorrow, Unpaid, Revenue.\n— All numbers use saved orders only. Drafts and cancelled orders are not included.\n— Tiles fit the screen height: there is no scrolling on the home screen.\n— The Revenue tile is not tappable; the others open a list or a section.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "accepted",
+      "q": "Accepted orders",
+      "short": "How many orders are waiting and which days they fall on.",
+      "where": "The Accepted tile. Tap it to open the list of orders with the “accepted” status.",
+      "important": "— Only orders with the Accepted status count. In progress and Done are not included.\n— Bars: orders for today and the next six days; on the right, Later for everything beyond. The busiest of the seven days is highlighted dark.\n— At the bottom: the number of orders and their total.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "days",
+      "q": "Orders for today and tomorrow",
+      "short": "What to do today and what to prepare for tomorrow.",
+      "where": "The Today and Tomorrow tiles. Tap one to open that day's orders.",
+      "important": "— Orders are taken by order date, in the bakery's time zone. The date is shown in the tile's corner.\n— Today: a ring by status: Accepted, In progress, Done. The center shows done/total. If all of the day's orders are done, the tile shows that.\n— Tomorrow: customers and the totals of their orders, in descending order. With more than three customers, two are shown plus “+N more”.\n— At the bottom: the number of orders and the total.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "stock",
+      "q": "Stock control (Full plan)",
+      "short": "How many stock items need attention: what will run short for orders and where expiry dates are an issue.",
+      "where": "The Stock control tile. Tap the Ingredients, Semi-finished goods or Packaging row to open stock with those items.",
+      "important": "— The big number is the sum of the three rows. Non-zero rows are highlighted red.\n— A row counts items that will not be enough for accepted orders and items with an expiry problem. Packaging is counted separately: not enough for orders.\n— At the bottom: “Expiry dates: N soon · expired: N” or “all good”.\n— On Free and Light the tile shows “—” and “On the Full plan”. Tapping it opens a window offering to go to plans.\n— For stock and shortages, see the Inventory section.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "unpaid",
+      "q": "Unpaid",
+      "short": "How many orders are not fully paid and how much money you have yet to receive.",
+      "where": "The Unpaid tile. Tap it to open a window with unpaid items by customer, the same as Unpaid in Documents.",
+      "important": "— The number: all saved orders that are not fully paid, regardless of date.\n— Below: Due with the total remaining. If any are overdue, Overdue shows with the amount and count.\n— Top debtor: the customer with the largest balance.\n— In By order mode the window shows orders without any mention of invoices.\n— How this tile differs from Unpaid in Documents is explained in the Documents and payment section.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "revenue",
+      "q": "Revenue this month",
+      "short": "How much money this month's orders have brought and how it compares with last month.",
+      "where": "The Revenue tile. It is not tappable.",
+      "important": "— The number: the total of this month's orders, including VAT if the bakery is a VAT payer. It includes orders dated later than today within the month.\n— On Full: a chart of two months (this and last, cumulative) and a comparison with the same period of last month (“vs last month”).\n— At the bottom: on Full with the permission to view costs, the month's Profit. Otherwise, Orders this month and their count.\n— Payments do not count toward revenue: it is orders, not receipts.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "strip",
+      "q": "The strip at the top: greeting and special dates",
+      "short": "A thin strip above the tiles. It shows a customer's upcoming special date, or a greeting when there are none.",
+      "where": "Tap the strip. One date opens the customer card. Several open a list, with “+N” on the strip.\nTo turn it on or off: Settings → Customers' special dates → Reminders on the home screen.",
+      "important": "— The greeting changes with the time of day and includes your name.\n— A date appears on the strip if it is within N days. N (“Remind”) is shared by the whole bakery and set by the owner or a manager.\n— The switch works on this device only.\n— How to add special dates is described in the Customers section.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "vs",
+      "q": "Why the numbers differ from Analytics and Documents",
+      "short": "They are different counts: other periods, and orders instead of invoices.",
+      "where": "Home screen, Analytics, Documents.",
+      "important": "— The home screen shows today, tomorrow, the whole list of accepted orders and the current month. Analytics uses the period you choose.\n— Revenue here includes VAT (if you are a VAT payer); profit is without VAT.\n— Unpaid counts orders; Unpaid in Documents counts unpaid invoices.\n— Payments do not affect the home screen or Analytics, except for the Unpaid tile.",
+      "plan": "Any",
+      "added": "999"
+    }
+  ]
+}
