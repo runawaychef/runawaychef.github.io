@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "list",
+      "q": "What plans there are and what they cost",
+      "short": "Three plans: Free, Light and Full. For the first 7 days everything is available; after that you keep the plan you chose.",
+      "where": "Settings → Plan. Tap a plan card to expand the list of what it includes.",
+      "important": "— Free: no charge. After the 7-day trial, up to 50 orders and 10 free deletions.\n— Light: €2.99 per month. Unlimited orders, no analytics or reports.\n— Full: €5.99 per month. Everything: staff, reports, statistics, push notifications, inventory analytics.\n— Your current plan is marked Current plan.\n— In Google Play the store shows the price itself; it can differ by country and currency.\n— A subscription renews every month until you cancel it.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "trial",
+      "q": "The first 7 days: the trial",
+      "short": "Right after you sign up, all Full features are open for 7 days. No card needed.",
+      "where": "Settings → Plan.",
+      "important": "— The trial counts from the day the bakery was registered.\n— After it, the plan becomes Free unless you have subscribed.\n— Data you entered during the trial stays.\n— To keep analytics, staff and notifications after the trial, choose Full.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "limit",
+      "q": "The Free plan limit",
+      "short": "On Free you can keep up to 50 orders. 10 deletions are free: a deleted order does not take up space in the limit.",
+      "where": "Settings → Plan: under the plan name you see Orders: N of 50 and Free deletions: N of 10.",
+      "important": "— Saved orders count toward the limit. Empty drafts and demo orders do not count.\n— When you reach 40 orders, the app shows a reminder. Closer to the limit it appears more often. From the banner you can go straight to Plans.\n— When you delete an order, the confirmation says whether this deletion is free or the order will keep taking up space in the limit.\n— When the limit is reached, the app tells you and offers to move to a paid plan.\n— On Light and Full there is no limit: Plan says No limits are currently applied.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "compare",
+      "q": "How Light differs from Full",
+      "short": "Light removes the order limit. Everything related to analytics and team is on Full only.",
+      "where": "Settings → Plan → tap a plan card: a list with checkmarks appears.",
+      "important": "— On every plan: orders (cards, calendar, filters), the customer card with debt and order history, inventory (batches, receiving, write-off).\n— Light and Full: unlimited orders.\n— Full only: Statistics & inventory analytics, Cost & profit breakdown, Price charts & stock forecast, Staff & activity log, Push notifications, Customer special dates.\n— Locked features are marked On the Full plan in the app.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "buy",
+      "q": "How to subscribe or change plan",
+      "short": "Choose a plan in Plan and confirm the payment in the window that opens.",
+      "where": "Settings → Plan → on the plan you want, tap Choose.",
+      "important": "— Only the owner can do this.\n— A payment window opens. After you pay, the plan turns on within a few seconds. If you cancel the payment, nothing is charged.\n— If you already have a subscription and choose a lower plan, it takes effect at the next renewal: the app says Downgrade confirmed. Your plan will change at the next renewal.\n— If the card says Coming soon instead of a Choose button, subscribing is not open yet in your version of the app.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "cancel",
+      "q": "How to cancel or update the payment method",
+      "short": "You can cancel at any time. The plan stays until the end of the paid month, then becomes Free.",
+      "where": "Settings → Plan. If the subscription was made through Google Play, manage it in the Google Play app: Payments & subscriptions. Otherwise use the Manage subscription button under the cards.",
+      "important": "— The current plan shows how long it lasts: Renews on {date} or Cancelled. Active until {date}.\n— After cancelling it says After {date} the plan will switch to Free.\n— If you change your mind, tap Resume subscription.\n— If a payment fails, a warning appears — The payment failed… — with an Update payment method button. Otherwise the plan will be switched off.\n— Cancelling, changing the card and invoices are in subscription management.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "data",
+      "q": "What happens to your data after moving to Free",
+      "short": "Your data stays, but Full features are locked.",
+      "where": "Settings → Plan.",
+      "important": "— Orders, customers, products and inventory stay.\n— Locked: statistics, cost and profit, push, inventory analytics, special dates and staff. Special dates you entered are kept and return when you move back to Full.\n— The order limit applies (see The Free plan limit).\n— If you only need orders without a limit, Light is enough.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "owner",
+      "q": "Who can change the plan",
+      "short": "Only the bakery owner changes the plan.",
+      "where": "Settings → Plan.",
+      "important": "— Employees see in Plan: Only the owner can change the plan. They have no subscribe buttons.\n— The owner and employees see the same plan: it is shared by the whole bakery.\n— If you need to change the plan, ask the owner.",
+      "plan": "Any",
+      "added": "999"
+    }
+  ]
+}

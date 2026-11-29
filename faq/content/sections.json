@@ -145,14 +145,14 @@
  {
   "id": "plans",
   "order": 11,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Тарифы",
    "en": "Plans"
   },
   "desc": {
-   "ru": "7 дней, Free, Light и Full; оплата и смена тарифа",
-   "en": "7 days, Free, Light and Full; payment and changing the plan"
+   "ru": "Free, Light и Full; пробные 7 дней, лимит, подписка и отмена",
+   "en": "Free, Light and Full; 7-day trial, limit, subscription and cancelling"
   }
  },
  {
