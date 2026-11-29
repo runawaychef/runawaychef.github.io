@@ -80,14 +80,14 @@
  {
   "id": "docs",
   "order": 6,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Документы и оплата",
    "en": "Documents and payment"
   },
   "desc": {
-   "ru": "накладная и счёт, НДС, отметка оплат, долги",
-   "en": "delivery note and invoice, VAT, marking payments, debts"
+   "ru": "два режима оплаты, счета и накладные, сводный счёт, НДС, переплата",
+   "en": "two payment modes, invoices and delivery notes, consolidated invoice, VAT, overpayment"
   }
  },
  {

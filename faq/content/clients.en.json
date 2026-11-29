@@ -13,7 +13,7 @@
    "id": "card",
    "q": "What is in the customer card",
    "short": "The card holds contacts, discount, details, an order summary and all of the customer's orders.",
-   "where": "1. “Clients” → tap a customer.\n2. Tap the name at the top of the card (there is an arrow next to it) to open the fields: “Name”, “Preferred contact method”, Email, “Discount (%)”, “Notes”, address and details.\n3. Above the fields is the switch “Individual” / “Legal entity”.\n4. Below are the buttons “Special dates”, “Calendar” and “Documents” (this customer's documents), then the customer's orders.",
+   "where": "1. “Clients” → tap a customer.\n2. Tap the name at the top of the card (there is an arrow next to it) to open the fields: “Name”, “Preferred contact method”, Email, “Discount (%)”, “Notes”, address and details.\n3. Above the fields is the switch “Individual” / “Legal entity”.\n4. Below are the buttons “Special dates”, “Calendar” and “Documents” (this customer's documents; the button is there in the “By invoice” mode or if documents have already been issued), then the customer's orders.",
    "important": "— For a saved customer, changes are saved automatically when you leave a field. The “Save” button exists only on a new card.\n— If the customer has orders, the cells “Orders”, “Orders total” and “Unpaid” appear above them.",
    "plan": "Any",
    "added": "999"
@@ -31,7 +31,7 @@
    "id": "orders",
    "q": "Customer orders, “Unpaid” and the report",
    "short": "The card shows all of the customer's orders, how much is unpaid and which orders still need to be closed.",
-   "where": "Customer card → “Customer Orders” block.\n1. Period: “All time”, “This week”, “This month”, “This year”, “From – To”.\n2. Tap an order row to open it.\n3. The “N unpaid orders” tag opens the “Unpaid orders” window. Orders are grouped as “Consolidated invoice”, “Invoice”, “No invoice issued”. An order without an invoice has “Issue”, an issued one has “Open invoice”.\n4. “Product Summary Report for a Selected Period” shows what and how much the customer ordered; you can save it (“Download PDF”).",
+   "where": "Customer card → “Customer Orders” block.\n1. Period: “All time”, “This week”, “This month”, “This year”, “From – To”.\n2. Tap an order row to open it.\n3. The “N unpaid orders” tag opens the “Unpaid orders” window. Orders are grouped as “Consolidated invoice”, “Invoice”, “No invoice issued”. Invoices exist in the “By invoice” mode: an order without an invoice has “Issue”, an issued one has “Open invoice”. In the “By order” mode all orders are in the “No invoice issued” group.\n4. “Product Summary Report for a Selected Period” shows what and how much the customer ordered; you can save it (“Download PDF”).",
    "important": "— The due date is calculated the same way everywhere: from the invoice (consolidated or regular); with no invoice, from the order's “Pay by”; if that is empty too, order date + the customer's term.\n— 5 orders are visible in the list, the rest scroll.\n— A cancelled order stays in the customer card: you can open and copy it but not change it. How to cancel an order is described in the orders section.",
    "plan": "Any",
    "added": "999"

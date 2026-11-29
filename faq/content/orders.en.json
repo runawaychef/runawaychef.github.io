@@ -5,7 +5,7 @@
    "q": "What the “Orders” screen shows",
    "short": "Each order is a card. The colour of the strip on the left shows payment, not the order status; the status is on the button on the right.",
    "where": "Bottom menu → “Orders”.",
-   "important": "— Strip: dark red “Overdue”, terracotta “Unpaid”, yellow “Partially Paid”, green “Paid”.\n— The status button on the card: tap it to change the status without opening the order.\n— List sections: “Accepted”, “In Progress”, “Completed”. Completed orders are shown compactly.\n— The envelope icon on a card means the document has already been sent to the customer (grey — sent, blue — delivered, red — not delivered or marked as spam). Tap it for details.\n— The order's note is visible on the card.",
+   "important": "— Strip: dark red “Overdue”, terracotta “Unpaid”, yellow “Partially Paid”, green “Paid”.\n— The status button on the card: tap it to change the status without opening the order.\n— List sections: “Accepted”, “In Progress”, “Completed”. Completed orders are shown compactly.\n— The envelope icon on a card (“By invoice” mode) means the invoice or delivery note has already been sent to the customer (grey — sent, blue — delivered, red — not delivered or marked as spam). Tap it for details.\n— The order's note is visible on the card.",
    "plan": "Any",
    "added": "999"
   },
@@ -31,7 +31,7 @@
    "id": "filters",
    "q": "Filters, table and calendar",
    "short": "You can filter the order list by customer, period, staff and payment, show it as a table, or pick a day in the calendar.",
-   "where": "Icons above the list.\n1. On the left, four filters: customers (select several and tap “Done”), “Period” (“All time”, “This week”, “This month”, “From – To”), “Staff”, “Payment” (“Unpaid”, “Partially Paid”, “Paid”, “Overdue”, “No invoice”, “Cancelled”).\n2. On the right: “Cards” or “Table”, and a calendar next to it. In the calendar each day shows the number of orders; tap a day to show only that day.",
+   "where": "Icons above the list.\n1. On the left, four filters: customers (select several and tap “Done”), “Period” (“All time”, “This week”, “This month”, “From – To”), “Staff”, “Payment” (“Unpaid”, “Partially Paid”, “Paid”, “Overdue”, “No invoice” (only in the “By invoice” mode), “Cancelled”).\n2. On the right: “Cards” or “Table”, and a calendar next to it. In the calendar each day shows the number of orders; tap a day to show only that day.",
    "important": "— An active filter is highlighted. Filters work together and the same way for cards and the table.\n— When at least one filter is on, a strip appears above the list: how many orders and items are selected and their total (without and with VAT). Tap it to see the breakdown by item.\n— Table: orders by week, with a total under each week. The coloured dot by the date: red — accepted, yellow — in progress, green — completed. Tap the payment badge on the right to enter a payment; tap a row to open the order.\n— “Cancelled” appears in the “Payment” filter only if there are cancelled orders.",
    "plan": "Any",
    "added": "999"
@@ -85,7 +85,7 @@
    "id": "from-order",
    "q": "Payment and documents from an order",
    "short": "You can record a payment and issue a document right from the order or from the list.",
-   "where": "In the order card: the “Payment” block, the “+ Add payment” button and the “Prepare and send document” button. In the list: swipe the card right → “Pay” and “Send”.",
+   "where": "In the order card: the “Payment” block, the “+ Add payment” button and the document button: in the “By order” mode (the default) it is “Send order confirmation”, in the “By invoice” mode it is “Prepare and send document”. In the list: swipe the card right → “Pay” and “Send”.",
    "important": "— For details on payment, invoices and delivery notes, see the “Documents and payment” section.\n— The buttons appear once the order is saved.",
    "plan": "Any",
    "added": "999"
