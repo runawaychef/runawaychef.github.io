@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "id": "where",
+      "q": "Where your data is stored and who can see it",
+      "short": "Data is stored on servers in the European Union. Only your bakery sees it: the owner and employees with permissions.",
+      "where": "Details: Settings → About Simple Bake → Privacy Policy.",
+      "important": "— Storage and sign-in are provided by Supabase.\n— Your bakery data is used only to run the app. We do not sell it or use it for advertising.\n— We do not receive or store your card details: the payment platform processes the payment.\n— For a fast start the app keeps a snapshot of the data on your device. It is erased when you sign out.\n— If you delete the app from your phone, the account and the data on the server remain.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "login",
+      "q": "Signing in, password and signing out",
+      "short": "You can sign in with email and password or with Google. A password can be reset by email.",
+      "where": "Sign-in screen; signing out: Settings → Team & Access → Sign out.",
+      "important": "— The password must be at least 6 characters.\n— Forgot your password: on the sign-in screen tap Forgot password?, enter your email and follow the link in the email. The link works once; if it has expired, request a new one.\n— Sign out leaves the app completely and you must sign in again.\n— On a shared device an employee is switched without signing out (see Team).",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "backups",
+      "q": "Server backups",
+      "short": "We automatically copy the database and photos every day. Backups exist to restore data after a technical failure.",
+      "where": "Runs automatically, nothing to turn on.",
+      "important": "— Daily copies are kept for 30 days, then deleted.\n— One copy a month (for the 1st) is kept for 12 months.\n— Backups are stored protected; only the service owner has access.\n— Data you delete disappears from the working database at once, and from backups when their retention period ends.\n— Backups are for recovery after a failure and do not replace the trash and archive for accidental deletions.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "download",
+      "q": "Download Backup: what is in the file",
+      "short": "The button downloads a JSON file with products, customers and orders to your device.",
+      "where": "Settings → Data Management → Download Backup.",
+      "important": "— Products: name and price.\n— Customers: name, contact, discount.\n— Orders: customer, date, status, discount, items, notes; cancelled ones too.\n— Inventory, recipes, payments and documents are not in the file.\n— The file cannot be loaded back into the app: it is a copy for your own records.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "restore",
+      "q": "Deleted something by mistake: can it be restored",
+      "short": "Orders stay in the trash for 30 days. Customers, products and employees can be archived instead of deleted.",
+      "where": "Orders: Settings → Data Management → Deleted Orders. Archive: in the customer, product or employee card.",
+      "important": "— An order from the trash can be restored or deleted forever; after 30 days it is removed automatically. More in the Orders section.\n— If a customer has orders or advance payments, the app offers the archive instead of deleting.\n— In inventory, records are not deleted: a mistake is fixed with a new adjustment, and a surplus is set to zero.\n— If nothing helps, write to support (Contact Us in About Simple Bake).",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "reset",
+      "q": "Reset all bakery data",
+      "short": "The reset erases test data and restarts document numbering. Only the owner can do it, and it cannot be undone.",
+      "where": "Settings → Data Management → Reset all bakery data.",
+      "important": "— Three steps: a warning, a list of what will be erased (with counts), and typing the bakery name.\n— Everything is erased: orders, payments, documents, customers, products, semi-finished products, ingredients, packaging, stock and the archive. Document numbers restart from 1.\n— Settings, company details, team and subscription remain.\n— After the reset the data cannot be recovered.\n— If a bank is connected to the bakery, reset is unavailable: contact support.\n— Use it when you have finished testing and want a clean start.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "delete",
+      "q": "How to delete your account",
+      "short": "The account is deleted on request to support. The owner sends the request.",
+      "where": "Settings → Team & Access → Delete Account → Send deletion request.",
+      "important": "— Your mail app opens with a ready letter containing the bakery name and number. You need to send it.\n— All organization data will be deleted: orders, customers, products, inventory and the activity log. This cannot be undone.\n— The request is processed manually; data is deleted within 30 days after the request is confirmed, except where the law requires keeping it.\n— From backups the data leaves when their retention period ends (up to 12 months).\n— If you only want to clear the data and keep working, use the data reset.",
+      "plan": "Any",
+      "added": "999"
+    }
+  ]
+}

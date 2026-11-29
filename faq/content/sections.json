@@ -158,14 +158,14 @@
  {
   "id": "security",
   "order": 12,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Данные и безопасность",
    "en": "Data and security"
   },
   "desc": {
-   "ru": "где хранятся данные, удаление аккаунта, резервные копии",
-   "en": "where data is stored, account deletion, backups"
+   "ru": "где хранятся данные, вход, копии, корзина, сброс и удаление аккаунта",
+   "en": "where data is stored, sign-in, backups, trash, reset and account deletion"
   }
  },
  {
