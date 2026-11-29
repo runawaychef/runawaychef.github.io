@@ -132,14 +132,14 @@
  {
   "id": "settings",
   "order": 10,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Настройки",
    "en": "Settings"
   },
   "desc": {
-   "ru": "компания, язык, уведомления, данные",
-   "en": "company, language, notifications, data"
+   "ru": "карта настроек, информация о компании, реквизиты, логотип, часовой пояс, уведомления, особые даты, журнал действий",
+   "en": "settings map, business information, details, logo, time zone, notifications, special dates, activity log"
   }
  },
  {

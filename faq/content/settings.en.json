@@ -1,0 +1,94 @@
+{
+  "items": [
+    {
+      "id": "map",
+      "q": "What's in Settings and where to find it",
+      "short": "All app settings are on one screen. Some items are only for the owner or only on the Full plan.",
+      "where": "The Settings icon at the top of the screen.",
+      "important": "— At the top: the interface language, the current employee (Switch button) and Plan.\n— Business Information is owner-only. It holds the name, country, details, logo and payment mode.\n— Team & Access: staff, Switch Staff Member, Sign out, Delete Account. See the Team and Data and security sections.\n— Push notifications and Customers' special dates are on the Full plan.\n— Data Management: Download Backup, Activity Log, Deleted Orders, demo data and reset.\n— About Simple Bake: version, documents, Contact Us, FAQ.\n— How to change the language and start the App tour is in the Getting started section.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "company",
+      "q": "Business Information: name, country, currency",
+      "short": "The bakery's main details. Only the owner sees them. Changes save automatically; there is no Save button.",
+      "where": "Settings → Business Information → the Bakery block.",
+      "important": "— Fill in Bakery name, Country, Bakery time zone and Currency.\n— When you choose a country, the currency and VAT rate fill in automatically, and the time zone does too if it is not set yet. You can change all of them by hand.\n— Contacts, details and bank appear only after you choose a country.\n— The name is shown at the top of the app and in documents.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "requisites",
+      "q": "Details and contacts for documents",
+      "short": "These details go into the header of invoices, delivery notes and order confirmations.",
+      "where": "Business Information → the Contacts and Details for documents blocks.",
+      "important": "— Contacts: Phone, Email, Address. Turn on Send myself a copy when sending documents to receive a copy of each email sent.\n— Entity type: Individual or Legal entity. The fields depend on it.\n— Legal entity: legal name, registration number, VAT code, owner or representative and their job title. Individual: legal name for documents, personal code, and a VAT code if needed. Some field names depend on the country.\n— Bank details: Bank, IBAN / Account number, SWIFT / BIC.\n— What you need for a complete invoice is in the Documents and payment section.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "logo",
+      "q": "Logo in documents",
+      "short": "You can place your logo in the header of documents.",
+      "where": "Business Information → Document logo.",
+      "important": "— Upload: choose an image (up to 3 MB). The Adjust Logo window opens: drag the image, set the size with the slider, then Apply.\n— Turn on Include logo in documents, otherwise the logo will not appear.\n— Remove deletes the logo.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "timezone",
+      "q": "Bakery time zone and “today”",
+      "short": "The app uses the bakery time zone to calculate order and invoice dates and the word “today”.",
+      "where": "Business Information → Bakery time zone.",
+      "important": "— The zone is shared by the whole bakery and does not depend on where an employee is.\n— Below the field you can see the current time at the bakery.\n— If you choose Device time, the zone comes from the phone.\n— The Today and Tomorrow tiles on the home screen depend on it.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "payvat",
+      "q": "Payment mode and VAT",
+      "short": "Payment mode and VAT are set in the same place, in Business Information. Owner only.",
+      "where": "Business Information → Documents and payment, VAT payer, VAT Rate (%).",
+      "important": "— The payment mode (By order or By invoice) and Keep records from date are described in the Documents and payment section.\n— Not every country has VAT. Turn on VAT payer only if your country has VAT and the bakery pays it. Sales tax (US, Canada) is not supported yet.\n— VAT payer since sets the date from which orders include VAT.",
+      "plan": "Any",
+      "added": "999"
+    },
+    {
+      "id": "push",
+      "q": "Push notifications (Full plan)",
+      "short": "Your phone tells you about new orders and sends daily summaries.",
+      "where": "Settings → Push notifications → Receive notifications on this device.",
+      "important": "— Notifications are turned on for each device separately.\n— Choose what to receive: New orders and Daily summaries (Today & Tomorrow).\n— When you turn them on, the phone asks for permission. If notifications are blocked, enable them in the phone or browser settings and try again.\n— If the device or browser does not support push, the item says notifications are not available.\n— On Free and Light the switch is replaced with On the Full plan.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "memo",
+      "q": "Reminders for customers' special dates (Full plan)",
+      "short": "The app reminds you of customers' dates (birthdays and others) on the home screen.",
+      "where": "Settings → Customers' special dates.",
+      "important": "— Remind sets how many days ahead of the date a reminder appears. The value is shared by the whole bakery; the owner and managers can change it.\n— Reminders on the home screen turns the strip on the home screen on or off. It applies to this device only.\n— How to add a special date is described in the Customers section.\n— On Free and Light there are no reminders, but the dates you entered are kept and come back after you move to Full.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "log",
+      "q": "Activity Log (Full plan)",
+      "short": "Who did what in the app: orders, customers, products, sign-ins and sign-outs.",
+      "where": "Settings → Data Management → Activity Log. Visible to the owner only.",
+      "important": "— You can filter entries by employee and by action type: Orders, Order Items, Customers, Products, Sign-in / Sign-out.\n— Tap an order entry to open it (except deleted orders).\n— Entries about deleted employees and orders stay in the log.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "about",
+      "q": "About Simple Bake: version and Contact Us",
+      "short": "The app version, legal documents and a way to reach us.",
+      "where": "Settings → About Simple Bake.",
+      "important": "— The version and build number are shown. They are useful when you write to support.\n— Privacy Policy and Terms of Service.\n— Contact Us: type your message and press Send. Your mail app opens with a ready email to support, and you just send it.\n— FAQ opens these pages in a window inside the app. It needs an internet connection.",
+      "plan": "Any",
+      "added": "999"
+    }
+  ]
+}
