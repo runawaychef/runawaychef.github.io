@@ -41,14 +41,14 @@
  {
   "id": "menu",
   "order": 3,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Меню и себестоимость",
    "en": "Menu and costing"
   },
   "desc": {
-   "ru": "изделия, рецепты, расходы и расчёт себестоимости",
-   "en": "products, recipes, expenses and cost calculation"
+   "ru": "экран «Меню», изделие и рецепт, размер партии, прочие расходы, расчёт себестоимости, копирование, архив",
+   "en": "Menu screen, product and recipe, batch size, other costs, cost calculation, copying, archive"
   }
  },
  {

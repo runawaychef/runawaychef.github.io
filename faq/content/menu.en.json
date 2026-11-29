@@ -1,0 +1,103 @@
+{
+ "items": [
+  {
+   "id": "screen",
+   "q": "What is on the “Menu” screen",
+   "short": "All your products are here. At the top there is a search by name and a view switch: tiles or cards.",
+   "where": "Bottom menu → “Menu”.",
+   "important": "— By default products are shown as tiles: photo, name and price. A red mark on a tile means the recipe is not marked as complete.\n— In card view you also see “Cost / pc”, “Profit / pc” and “Margin”, plus the tags “recipe ✓”, “recipe incomplete” and “no unit set”.\n— Swipe a card left for “Copy” (card view only).\n— New product: the “+” button.\n— The chosen view is remembered.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "add",
+   "q": "How to add a product",
+   "short": "Fill in the name, sale unit and price and tap “Save”: the recipe appears after that.",
+   "where": "Menu → “+”.\n1. “Add photo” if you like.\n2. Item name.\n3. “Sold by”: “per piece (pcs)” or “by weight (kg)”.\n4. “Sale price”.\n5. “Save”.",
+   "important": "— The recipe and other costs open after saving. After that changes are saved automatically.\n— The unit is a choice of two: pieces or kilograms. Until a unit is chosen, the cards in the list show dashes instead of the cost.\n— The app puts this price into an order when you add the product; you can change it there.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "recipe",
+   "q": "How to fill in a recipe",
+   "short": "A recipe is a list of ingredients and their quantities for one batch of the product.",
+   "where": "Menu → product → “Recipe (Per Batch)”.\n1. Start typing in the “Ingredient” field and choose from the list. A semi-finished product can be chosen too: it has “(semi-finished item)” in its name.\n2. Enter the quantity (in the unit of the ingredient itself: grams, millilitres, pieces).\n3. Tap “+ Add”.\n4. Tap a row to change its quantity.",
+   "important": "— The ingredient you need is missing: type its name and a green create button appears under the field. The “New ingredient” window opens: name, package price and size, unit.\n— A recipe row can be deleted if you have the delete permission.\n— Each row shows its cost at the current unit price.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "cost",
+   "q": "Batch size and how the cost is calculated",
+   "short": "A recipe describes a batch. Cost per piece is the batch cost divided by the batch size.",
+   "where": "Menu → product → the “Batch Size” field next to the recipe.",
+   "important": "— Batch cost = ingredients (quantity × unit price; for semi-finished products, their unit cost) + “Other costs”.\n— Example: the recipe is dough for 12 buns, batch size 12. The batch costs 6, so one bun costs 0.50.\n— Profit per piece = “Sale price” minus the cost per piece. Margin = profit / price, in percent.\n— Stock is written off the same way: the recipe quantity is divided by the batch size and multiplied by the quantity in the order.\n— A deleted ingredient is left out of the calculation.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "other-costs",
+   "q": "“Other costs”: energy, label, delivery",
+   "short": "Costs that are not in stock go into the cost as separate items.",
+   "where": "Menu → product → “Other costs”.\n1. In the “Name” field choose “Packaging”, “Label”, “Energy”, “Delivery”, “Other” or type your own item.\n2. “Amount”.\n3. “Basis”: per piece (or per kg) or “per batch”.\n4. “+ Add”. Tap a row to change it.",
+   "important": "— “Per piece” is multiplied by the batch size, “per batch” is taken as is.\n— These items are not written off from stock: they only affect the cost.\n— Packaging that should be written off from stock and go into the order is created in Inventory, the “Packaging” tab (see the “Inventory” section). It is not part of a product's cost.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "copy",
+   "q": "How to copy a product or a recipe",
+   "short": "A similar product can be copied, and another product's recipe can be added to the current one.",
+   "where": "1. Copy a product: Menu (card view) → swipe left → “Copy”. A new card opens: check it and tap “Save”.\n2. Recipe from another product: in the card “Copy recipe from another menu item” → choose the product → confirm.",
+   "important": "— The copy gets the name “… (copy)”, the same unit, price, batch size and “Other costs”. The recipe is not copied: add it as a second step.\n— Copying a recipe adds the missing items to the ones you already have. Items that are already there are skipped, and the app tells you how many.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "flags",
+   "q": "The “Recipe Complete” and “Track stock continuously” checkboxes",
+   "short": "The first is a reminder to you that the recipe is ready. The second includes the product in inventory analytics (Full).",
+   "where": "Menu → product → the two checkboxes under the totals.",
+   "important": "— “Recipe Complete” calculates and blocks nothing. While it is unchecked, the product has a warning mark in the list.\n— It clears itself if you delete a recipe row. If you add or change a row, clear and check it yourself.\n— “Track stock continuously” (Full plan): the product goes into the “days left” forecast and the shortage warnings. Stock is always written off, whatever this checkbox says.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "trend",
+   "q": "Cost trend",
+   "short": "The chart shows how the cost per piece changed when ingredient prices changed.",
+   "where": "Menu → product → “Cost trend” → “30 d”, “90 d” or “All time”.",
+   "important": "— At least two points are needed: if prices did not change, you will see “Not enough data”.\n— The chart is available on the Full plan to those who have the “View Cost and Margin” permission.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "who-sees",
+   "q": "Who sees cost and profit",
+   "short": "Cost figures can be hidden from employees. “Profit” and “Margin” in the product card are on Full only.",
+   "where": "Settings → “Team & Access” → employee → the “View Cost and Margin” permission.",
+   "important": "— Without this permission the product card has no “Cost per piece” and “Batch Cost”.\n— “Profit per piece”, “Margin” and “Cost trend” in the product card are shown only on the Full plan and only with this permission.\n— The “Menu” list and the cost of recipe rows are not hidden by this permission yet: if hiding the calculations matters, do not give access to Menu.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "prices",
+   "q": "Ingredient prices changed: what about orders",
+   "short": "Old orders are not recalculated: an item's cost is fixed when it is added to an order.",
+   "where": "Order → items.",
+   "important": "— A new ingredient price affects the product in “Menu” at once, and new order items from the moment they are added.\n— When products are written off from stock, an item's cost may be refined using the real batch prices.\n— So the profit of an order completed long ago does not change with today's prices.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "archive",
+   "q": "How to remove a product: archive and delete",
+   "short": "A product with no orders can be deleted. If it has been in orders, it goes to the archive.",
+   "where": "Menu → product → “Delete menu item” (the delete permission is needed).\nArchive: at the bottom of the list, “Archive (N)”. Tap the line to open it, then “Restore” on a product.",
+   "important": "— Deleting is irreversible: the recipe is deleted, orders with this product stay but lose their link to it, and their documents will have no unit of measure.\n— If the product is already in orders, the button offers “Archive”. It cannot be archived while it is in unfinished orders: the app lists them with a “Go there” button.\n— An archived product disappears from pickers in new orders but stays in old orders and documents.\n— “Restore” brings the product back and offers to restore its ingredients if they are archived.",
+   "plan": "Any",
+   "added": "999"
+  }
+ ]
+}
