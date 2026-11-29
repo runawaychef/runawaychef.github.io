@@ -1,0 +1,112 @@
+{
+ "items": [
+  {
+   "id": "screen",
+   "q": "What is on the “Inventory” page",
+   "short": "Here are the stock levels of everything you use. At the top there is a search and three tabs: “Ingredients”, “Semi-finished Products”, “Packaging”.",
+   "where": "Bottom menu → “Inventory”.",
+   "important": "— Ingredients and packaging share one page, semi-finished products have their own tab.\n— The search and tabs are pinned at the top and stay in place when you scroll.\n— On the Full plan there is an “All / Needs attention” filter and a 7, 30 or 90 day period. Next to the stock you see “Stock until ≈ date” or “Short from date”.\n— Tap an item to open its card. Swipe a card left for “Copy”.\n— New item: the “+” button.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "now-after",
+   "q": "What “Now” and “After write-off” mean",
+   "short": "“Now” is what is physically on the shelf. “After write-off” is what will be left once all accepted orders are made.",
+   "where": "In the list and in the item card.",
+   "important": "— A red stripe and a red number mean the stock has run out or gone below zero.\n— If “After write-off” is below zero, accepted orders will not be covered: buy more.\n— Ingredients are written off as soon as a product is added to an order, not by the order status.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "receive",
+   "q": "How to record a purchase",
+   "short": "Bought an ingredient? Record “Stock in”: the stock grows and the price updates.",
+   "where": "Inventory → ingredient → “Stock in”.\n1. Fill in the date, quantity, package price and package size. The unit price is calculated for you.\n2. On the Full plan you can set “Best before” (quick options: same as last time, +N days, clear).\n3. Save.",
+   "important": "— Without a quantity only the new price is saved; the stock stays the same.\n— The unit price affects product costs.\n— On Light the shelf life is locked: “Expiry dates — on the Full plan”.\n— Every purchase becomes a batch: see “Stock by batch”.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "writeoff",
+   "q": "How to write off spoiled stock or things taken for yourself",
+   "short": "If an ingredient spoiled or you took it for yourself, write it off by hand.",
+   "where": "Inventory → ingredient → “Write off”.\n1. Enter the quantity.\n2. Reason (optional): “Spoiled”, “Personal use”, “Inventory recount” or “Other” with a note.\n3. Tap “Write off”.",
+   "important": "— The same works for semi-finished products and packaging.\n— The entry goes to “Stock history”.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "count",
+   "q": "Inventory count: how to fix the stock levels",
+   "short": "Counted the shelf? Enter the real figure and the app corrects the stock.",
+   "where": "Inventory → “Inventory count” (at the top of the page or in an item card).\n1. Enter the actual quantity. Empty fields are skipped.\n2. Tap “Save Inventory Count”.",
+   "important": "— The difference is recorded in “Stock history” as a separate entry.\n— This is the best way to fix a mistake: do not edit old records, make a new one.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "history",
+   "q": "Stock history, batches and prices",
+   "short": "The ingredient card shows where the stock came from and how the price changed.",
+   "where": "Ingredient card:\n1. “Stock history”: purchases, write-offs, counts.\n2. “Stock by batch”: what is left of each purchase. Batches are used in order, first in, first out.\n3. “Price trend” (30 days, 90 days, All) and “Price history”.",
+   "important": "— An entry in “Stock history” cannot be edited or deleted. Fix a mistake with a new entry: “Write off” or “Inventory count”.\n— A batch has no “Delete” button. To remove leftover stock, open the batch, enter 0 and tap “Save”: the batch stays, with zero.\n— In the batch window you can fix the balance and the price.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "tracking",
+   "q": "What “Track stock continuously” does",
+   "short": "The tick includes the item in inventory analytics: stock forecast and warnings.",
+   "where": "Ingredient card → “Track stock continuously”.",
+   "important": "— Analytics is available on the Full plan and only for tracked items.\n— It looks at all orders: you see “Stock until ≈ date” or “Short from date”, plus the line “For orders” / “Last N days”.\n— The red line tells you which order is short and how much to buy.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "shortage",
+   "q": "What if there are not enough ingredients",
+   "short": "The app warns you but does not stop you from saving the order.",
+   "where": "1. In a saved order: a red block “Not enough ingredients”.\n2. In a draft, when saving: a window with “Save anyway” and “Back”.\n3. In the order list (Full): a capsule “⚠ Short: …”.",
+   "important": "— It is a warning, not a ban.\n— On Full a red dot on “Inventory” and on the tab shows where there is a shortage. The dot on “Packaging” appears when packaging is short.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "packaging",
+   "q": "Packaging",
+   "short": "Packaging means boxes, liners, stickers, ribbons. It is written off from stock when you add it to an order.",
+   "where": "1. Inventory → “Packaging” tab → “+”.\n2. In the card set the selling price per unit.\n3. In an order: the “Order packaging” block → “+ Add”.",
+   "important": "— Price above zero: packaging goes on the invoice as a separate line and counts as revenue (VAT and the order discount apply as usual).\n— Price 0: packaging is written off and counted in the order cost, but the customer is not charged.\n— Packaging is not in recipes and is not part of a product's cost.\n— A copy of an order carries its packaging.\n— Gloves, baking paper and cleaning products do not need to be added here.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "semi",
+   "q": "Semi-finished products and “Produce Batch”",
+   "short": "A semi-finished product is a base (dough, cream) that you make ahead and then use in products.",
+   "where": "Inventory → “Semi-finished Products” tab.\n1. In the card set the batch size and unit, add ingredients to the batch recipe. Mark the primary ingredient with a star ⭐.\n2. “Produce Batch”: step 1, enter the actual quantity of the primary ingredient and tap “Calculate →”.\n3. “Confirm Production”: check what will be written off, correct the actual output if needed and tap “Confirm”.",
+   "important": "— The other ingredients are recalculated in proportion to the primary one.\n— On Full you can set “Shelf life … days from production date” and “Best before”.\n— Expired ingredients are marked with a red line “Expired: …” in the confirmation window, but production is not blocked.\n— “Write off” and “Inventory count” work for semi-finished products just as for ingredients.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "expiry",
+   "q": "Expiry dates",
+   "short": "On the Full plan the app watches “Best before” and tells you what is about to spoil.",
+   "where": "1. “Best before” is set when you record a purchase or produce a batch. It is shown in “Stock by batch”.\n2. On the home screen, in the inventory tile: “Expiry dates: N soon · expired: M” or “Expiry dates: all good”.\n3. Items expiring within 3 days and expired ones go to the “Needs attention” filter.",
+   "important": "— On Light expiry dates are locked.\n— If a product you add to an order has an expired ingredient, the app tells you and the item is still added: nothing is blocked.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "archive",
+   "q": "Delete or archive",
+   "short": "An item that has already been in use cannot be deleted, only archived. Anything in the archive can be brought back.",
+   "where": "Item card → “Archive” or “Delete ingredient” (when there are no traces).\nArchive: at the bottom of the list, the “Archive (N)” block. Tap the line to open it, then “Restore” on an item.",
+   "important": "— You can delete only what was never used: not in recipes, not in orders (the trash counts too), not in stock movements. Deleting is irreversible and erases the price history and movements.\n— An ingredient cannot be archived while it is in recipes. Packaging and products cannot while they are in unfinished orders. A semi-finished product cannot while it is in product recipes. The app shows up to 8 places with a “Go there” button.\n— If there is stock left: “Write off & archive” or “Keep the stock”.\n— An archived item disappears from recipe and order pickers but stays in old records.\n— “Restore” offers to bring back the archived ingredients of the recipe too.\n— Deleting demo data keeps the items that are already used.",
+   "plan": "Any",
+   "added": "999"
+  }
+ ]
+}

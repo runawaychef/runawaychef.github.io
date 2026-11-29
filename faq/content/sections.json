@@ -67,14 +67,14 @@
  {
   "id": "stock",
   "order": 5,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Склад",
    "en": "Inventory"
   },
   "desc": {
-   "ru": "ингредиенты, полуфабрикаты, упаковка, списание и нехватка",
-   "en": "ingredients, semi-finished items, packaging, write-off and shortages"
+   "ru": "страница склада, приход, списание, инвентаризация, партии, нехватка, упаковка, полуфабрикаты, срок годности, архив",
+   "en": "inventory page, stock in, write-off, inventory count, batches, shortages, packaging, semi-finished products, shelf life, archive"
   }
  },
  {
