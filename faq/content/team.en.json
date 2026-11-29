@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "what",
+      "q": "What Team is and where to find it",
+      "short": "Here you add employees and decide what each of them can see and do. Available on the Full plan.",
+      "where": "Settings → Team & Access → Staff & Permissions.",
+      "important": "— The button is visible to the owner and to employees with the Team & Access permission. On Free and Light the button is not shown.\n— The list shows the owner, employees, pending invitations and archived employees.\n— If you run the bakery alone, you do not need a team: the owner automatically has all permissions.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "kinds",
+      "q": "Shared device or personal sign-in",
+      "short": "An employee can work from your phone under their own name, or from their own phone with their own email.",
+      "where": "In the Staff & Permissions list each employee has a label: Owner, Personal Sign-In or Shared Device.",
+      "important": "— Shared Device: a record without an email. You sign in on one phone and pick the employee from a list.\n— Personal Sign-In: the employee registers with their own email and works from their own phone. They do not have to pick an employee at sign-in.\n— The kind depends on whether you enter an email when creating the record. It cannot be changed later: create a new employee instead.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "add",
+      "q": "How to add an employee and invite by email",
+      "short": "Create a record, set permissions and, for personal sign-in, enter the employee's email.",
+      "where": "1. Staff & Permissions → + Add Employee.\n2. Fill in Employee Name.\n3. For personal sign-in, enter Email for Personal Sign-In. For a shared device, leave it blank.\n4. Tick the Permissions and save.",
+      "important": "— After saving with an email, you will see Invitation created. Tell the employee to register in the app using exactly that email.\n— Until they register, the invitation stays in the list marked Pending Registration. Share sends a ready-made invitation text with a link; Cancel withdraws the invitation.\n— After registering, the employee gets access automatically.\n— If the email has a typo, cancel the invitation and create a new one.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "perms",
+      "q": "What the permissions mean",
+      "short": "Five checkboxes decide what an employee can see and do. The owner always has every permission.",
+      "where": "Employee card → Permissions.",
+      "important": "— View Cost and Margin: the employee sees cost, profit and margin. Without it those figures are hidden.\n— Delete orders and customers: deleting and cancelling orders, the orders trash, deleting customers, products, ingredients, payment records and price history. Without it there are no delete buttons.\n— View Reports and Statistics: opens Analytics (Full plan).\n— Team & Access: the employee sees the team list, invites new people (and sets their permissions) and deletes employees. Only the owner can grant or remove this permission.\n— Manage Inventory and Products: the description of this permission will be added later.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "edit",
+      "q": "How to change a name and permissions",
+      "short": "Tap an employee in the list, change the name or permissions and save.",
+      "where": "Staff & Permissions → tap an employee.",
+      "important": "— Only the owner can change an existing employee's permissions. An employee with Team & Access sets permissions only when creating a new record.\n— The owner's permissions cannot be changed: the owner always has all of them.\n— If you leave the page with unsaved changes, the app asks Save changes?.\n— New permissions take effect for the employee within a few minutes or when they return to the app.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "switch",
+      "q": "How to sign in as an employee and switch",
+      "short": "On a shared device, after signing in you choose who is working now. You can switch employees at any time.",
+      "where": "Settings → Switch Staff Member (or Switch next to your name at the top of settings) → confirm.",
+      "important": "— A selection screen opens with the list of employees and their roles. Pick the one you need.\n— Cancel brings back the previous employee.\n— Archived employees are not shown in the list.\n— A person with personal sign-in goes straight in under their own name when the app starts.\n— Sign out leaves the account entirely.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "delete",
+      "q": "Delete an employee or archive them",
+      "short": "An employee with no orders can be deleted. If orders or documents are linked to them, they can only be archived: the name stays in history.",
+      "where": "Staff & Permissions → tap an employee → Delete or Archive.",
+      "important": "— Delete: the employee and their personal sign-in disappear; activity log entries are kept. If they had a personal sign-in, their access to the bakery is revoked.\n— Archive: the name stays in orders and documents, but the employee no longer appears in the selection list. Personal sign-in and push notifications are revoked.\n— The app shows how many orders the employee has: Assigned in orders and created orders.\n— To bring an archived employee back: Archived employees (N) at the bottom of the list → Restore. Personal sign-in is not restored: invite them again.\n— You cannot archive the owner or yourself.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "owner",
+      "q": "What only the owner sees and does",
+      "short": "Some settings are owner-only, regardless of employee permissions.",
+      "where": "Settings.",
+      "important": "— Business Information, the payment mode, VAT payer, and changing the plan.\n— The Activity Log (Full plan).\n— Demo data, resetting the bakery data, deleting the account.\n— Granting and removing Team & Access, and changing existing employees' permissions.\n— The owner cannot be restricted, deleted or archived.",
+      "plan": "Full",
+      "added": "999"
+    }
+  ]
+}

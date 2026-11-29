@@ -119,14 +119,14 @@
  {
   "id": "team",
   "order": 9,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Команда",
    "en": "Team"
   },
   "desc": {
-   "ru": "сотрудники, права доступа",
-   "en": "employees and access rights"
+   "ru": "два вида входа, приглашение, права, смена сотрудника, архив",
+   "en": "two kinds of sign-in, invitations, permissions, switching employees, archive"
   }
  },
  {
