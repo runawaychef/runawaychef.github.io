@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "id": "access",
+      "q": "What Analytics shows and who can open it",
+      "short": "A summary of revenue, customers, products, profitability and ingredient usage. Available on the Full plan.",
+      "where": "The Analytics icon at the top. It is visible when the plan includes analytics and the employee has the Reports permission.",
+      "important": "— On Free and Light there is no icon. Plans are described in the Plans section.\n— The Profitability and Ingredients tiles, and profit in Revenue & profit, are visible only to staff who can view costs. Without that, the number of orders is shown instead of profit.\n— The owner grants permissions in the Team section.\n— Without access, tapping the icon shows a message that you have no access to analytics.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "screen",
+      "q": "How the Analytics screen works",
+      "short": "Five tiles. Tap a tile to open details and choose a period.",
+      "where": "1. Customers: a wide tile with a share ring, for the year.\n2. Revenue & profit: this month's revenue and bars for 6 months.\n3. Top products: the three best products of the month.\n4. Profitability: this month's margin and best products.\n5. Ingredients: ingredient usage this month.",
+      "important": "— Tiles show the current month; Customers shows the current year.\n— Choose a period inside the page. Each time you open it, the period resets to the default.\n— Back returns to the Analytics screen.\n— If there are no orders in the period, a tile says No data.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "revenue",
+      "q": "Revenue and profit",
+      "short": "Revenue and profit by month, with the period total and a comparison to the previous one.",
+      "where": "The Revenue & profit tile. Periods: 6 mo, 12 mo, Year, All.",
+      "important": "— Bars: green is revenue, gold is profit. Tap a month to highlight it. A table by month and a Total follow.\n— Above the chart is the period total, below it profit and margin. The ▲▼ arrow compares with the same previous period: vs prev. 6 mo, vs last year.\n— Year runs from January to the current month, compared with the same months last year.\n— Profit: order amount after discount, without VAT, minus cost. An item's cost is fixed when the order is created: later price changes do not alter old orders. Materials added to an order by hand also count toward cost. Without the cost permission only revenue is shown.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "clients",
+      "q": "Customers: who brings the most",
+      "short": "Order totals by customer and each customer's share.",
+      "where": "The Customers tile. Periods: Week, Month, Quarter, Year, All, plus a calendar for custom dates.",
+      "important": "— Year opens by default.\n— At the top: the period total and a comparison with the same previous period. The number of customers and orders is shown.\n— Ring: the five biggest customers and Others. Below is a list of all customers with amounts and percentages.\n— If the bakery is a VAT payer, amounts include VAT, and the total VAT is shown on its own line.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "top",
+      "q": "Top products",
+      "short": "Which products brought in the most money and how many were sold.",
+      "where": "The Top products tile. Same periods as Customers, Month by default.",
+      "important": "— Shown for each product: amount, quantity and share. Tap a row to expand details.\n— Eight products are shown; Show all opens the rest. There is a search by name.\n— The amount is price times quantity of order items, before the order discount.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "margin",
+      "q": "Profitability",
+      "short": "How much you earn on orders, and which products are the most and least profitable.",
+      "where": "The Profitability tile. Periods like Customers, Month by default.",
+      "important": "— At the top: margin for the period, profit, cost and a comparison with the previous period in percentage points.\n— Below is a list of products with cost, price and margin. Switch between Best and Worst. Tap a row to see profit per unit.\n— The list uses current prices and recipes and does not depend on the period. Only products with a filled-in recipe appear.\n— Margin color is a hint: green is high, gold is medium, red is low.\n— Requires the permission to view costs.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "ing",
+      "q": "Ingredients: what was used and how much",
+      "short": "Ingredient usage from orders for the period, in money and quantity.",
+      "where": "The Ingredients tile. Periods like Customers, Month by default.",
+      "important": "— The ring shows the five costliest ingredients and Others. A searchable list follows.\n— Switch between By cost and By quantity.\n— Usage comes from order recipes at the time of the order, so a later price or recipe change does not alter old orders.\n— This is usage by order recipes, not stock. See Inventory for stock and purchases. Materials added to an order by hand are not shown here, so the total can be lower than the cost in Revenue & profit.\n— Requires the permission to view costs.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "rules",
+      "q": "Which orders count, and why numbers differ from other screens",
+      "short": "Analytics counts saved, non-cancelled orders by order date, in any status.",
+      "where": "Applies on every Analytics page.",
+      "important": "— Not counted: drafts and cancelled orders.\n— An order falls into its month and year by its own date, not the payment date. Payments are not part of analytics.\n— Revenue and Customers include VAT if the bakery is a VAT payer. Profit and margin are without VAT. Top products is by items, before the order discount.\n— So totals can differ from the Documents tiles and the dashboard, which count payments and invoices.\n— In countries without VAT, all amounts are simply without tax.",
+      "plan": "Full",
+      "added": "999"
+    },
+    {
+      "id": "accuracy",
+      "q": "How to make the numbers more accurate",
+      "short": "Profit and margin are only as accurate as your recipes and prices.",
+      "where": "Menu → product → recipe. Inventory → ingredient → price.",
+      "important": "— A product needs a filled-in recipe, otherwise its cost is zero and profit is overstated.\n— Update ingredient prices through stock-in so the cost of new orders reflects real purchases. Old orders keep their cost.\n— A product's extra costs (electricity, packaging and so on) count if added to the calculation.\n— Profitability figures are an estimate from recipes, not an accounting result.",
+      "plan": "Full",
+      "added": "999"
+    }
+  ]
+}

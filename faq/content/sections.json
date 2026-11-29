@@ -93,14 +93,14 @@
  {
   "id": "stats",
   "order": 7,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Статистика",
-   "en": "Statistics"
+   "en": "Analytics"
   },
   "desc": {
-   "ru": "выручка, прибыль, лучшие изделия (тариф Full)",
-   "en": "revenue, profit, best products (Full plan)"
+   "ru": "доступ и тариф Full, выручка и прибыль, клиенты, топ изделий, рентабельность, ингредиенты",
+   "en": "access and Full plan, revenue and profit, customers, top products, profitability, ingredients"
   }
  },
  {
