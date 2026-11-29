@@ -18,7 +18,8 @@
     "text": {
      "ru": "Клиента с заказами, авансом или счетами больше нельзя удалить: кнопка «В архив». Если есть неоплаченное, аванс или невыполненные заказы, программа покажет, что закрыть сначала. Архив открывается над списком клиентов, «Восстановить» возвращает клиента. «Удалить клиента» осталось только у пустой карточки.",
      "en": "A customer with orders, an advance or invoices can no longer be deleted: use “Archive”. If something is unpaid, there is an advance or open orders, the app shows what to close first. The archive opens above the customer list; “Restore” brings the customer back. “Delete customer” remains only for an empty card."
-    }
+    },
+    "section": "clients"
    },
    {
     "build": "994",
@@ -33,7 +34,8 @@
     "text": {
      "ru": "Вместо «Долг» в списке и карточке клиента теперь «Не оплачено» и, если срок прошёл, красное «Просрочено». Клиенты с просрочкой идут первыми. Срок оплаты везде считается одинаково: из счёта, иначе из заказа, иначе дата заказа плюс отсрочка клиента. Аванс клиента показывается зелёной меткой.",
      "en": "Instead of “Debt”, the customer list and card now show “Unpaid” and, if the due date has passed, a red “Overdue”. Customers with overdue amounts come first. The due date is calculated the same way everywhere: from the invoice, otherwise from the order, otherwise order date plus the customer's payment term. A customer's advance shows as a green tag."
-    }
+    },
+    "section": "clients"
    }
   ]
  },

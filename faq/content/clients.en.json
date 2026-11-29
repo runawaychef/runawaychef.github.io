@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "id": "list",
+   "q": "How to find a customer and what the list shows",
+   "short": "The list shows how many orders each customer has, the total, what is unpaid and what is overdue. Customers with overdue amounts come first, then those with unpaid amounts, then the rest alphabetically.",
+   "where": "1. Bottom menu → “Customers”.\n2. Search: the “Search by name...” field at the top.\n3. Two icons next to the search switch the list view between tiles and cards. The choice is remembered on this device.",
+   "important": "— Tile: name, order count (“N ord.”), “Total”, “Unpaid”, a red “Overdue” line (only if there is one), a green “Credit” line (if the customer has an advance) and “Active”.\n— “Unpaid” is the whole unpaid amount. “Overdue” is the part of it whose due date has passed, so the two do not add up. Draft orders are not counted in either.\n— Card: cells “Orders”, “Orders total”, “Unpaid” (with a red “overdue …” under it), tags “Discount N%”, “N-day payment term”, “Credit …”, a “N unpaid orders” tag (red only when something is overdue) and, on the Full plan, a gold tag for the nearest special date.\n— A customer without a name is shown in red: open it and enter the name.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "card",
+   "q": "What is in the customer card",
+   "short": "The card holds contacts, discount, details, an order summary and all of the customer's orders.",
+   "where": "1. “Clients” → tap a customer.\n2. Tap the name at the top of the card (there is an arrow next to it) to open the fields: “Name”, “Preferred contact method”, Email, “Discount (%)”, “Notes”, address and details.\n3. Above the fields is the switch “Individual” / “Legal entity”.\n4. Below are the buttons “Special dates”, “Calendar” and “Documents” (this customer's documents), then the customer's orders.",
+   "important": "— For a saved customer, changes are saved automatically when you leave a field. The “Save” button exists only on a new card.\n— If the customer has orders, the cells “Orders”, “Orders total” and “Unpaid” appear above them.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "terms",
+   "q": "Customer discount, payment term and details",
+   "short": "Set the discount and payment term once, and they are filled into the customer's orders. Details are needed for invoices to companies.",
+   "where": "Customer card → tap the name at the top → fields.\n1. “Discount (%)”: the percentage for the customer's orders. You can change it in an order.\n2. “Payment term, days”: how many days the customer has to pay.\n3. Address, “Registration number” (legal entity) or “Personal code” (individual), “VAT code”.",
+   "important": "— The discount is copied into an order when you choose the customer. If you change the discount in the card later, orders already created keep the old one.\n— The “Pay by” date is calculated automatically: order date + the customer's term. It follows the card until you set a date in the order by hand; if an invoice has been issued, the date comes from the invoice. If no term is set, individuals get 0 days and everyone else 7.\n— “VAT code” is shown if “VAT payer” is on in Settings → “Company” and your country needs it.\n— Without an address and details, a company invoice will be incomplete.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "orders",
+   "q": "Customer orders, “Unpaid” and the report",
+   "short": "The card shows all of the customer's orders, how much is unpaid and which orders still need to be closed.",
+   "where": "Customer card → “Customer Orders” block.\n1. Period: “All time”, “This week”, “This month”, “This year”, “From – To”.\n2. Tap an order row to open it.\n3. The “N unpaid orders” tag opens the “Unpaid orders” window. Orders are grouped as “Consolidated invoice”, “Invoice”, “No invoice issued”. An order without an invoice has “Issue”, an issued one has “Open invoice”.\n4. “Product Summary Report for a Selected Period” shows what and how much the customer ordered; you can save it (“Download PDF”).",
+   "important": "— The due date is calculated the same way everywhere: from the invoice (consolidated or regular); with no invoice, from the order's “Pay by”; if that is empty too, order date + the customer's term.\n— 5 orders are visible in the list, the rest scroll.\n— A cancelled order stays in the customer card: you can open and copy it but not change it. How to cancel an order is described in the orders section.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "calendar",
+   "q": "Customer calendar",
+   "short": "The calendar shows on which days the customer had and will have orders.",
+   "where": "Customer card → “Calendar”.\n1. Scroll through the months: days with orders are marked.\n2. “All masters”: choose a master to see only their orders.\n3. Tap a day to see that day's orders.\n4. “+ Order for this day” creates a new order for the customer on that date.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "memo",
+   "q": "Customer special dates and reminders",
+   "short": "Note a customer's birthday or anniversary and the app reminds you ahead of time, so you can prepare.",
+   "where": "1. Customer card → “Special dates” → “+ Special date”.\n2. “Title”: type your own or choose “Birthday”, “Anniversary”, “Opening”.\n3. “Date”: day and month; the year is optional (with a year the app shows the age or number of years).\n4. “Repeat”: “Every year” or “Once” (a one-time date needs a year).\n5. “Note”, for example “loves carrot cake” → “Save”.\nReminders: a gold tag on the customer in the list; on the home screen the block “Upcoming customers' special dates”. Settings → “Customers' special dates”: “Remind … days ahead” (for the whole bakery; changed by the owner or a manager) and “Reminders on the home screen” (this device only).",
+   "important": "— A Full plan feature. On other plans it is locked, and dates already entered are kept and return after you upgrade to Full.",
+   "plan": "Full",
+   "added": "999"
+  },
+  {
+   "id": "fromorder",
+   "q": "How to add a customer straight from an order",
+   "short": "You do not need to leave the order to create a new customer.",
+   "where": "1. Order → “Customer” field → type the name → “+ New customer “Name””.\n2. In the card that opens, fill in what you need and tap “Save”.\n3. “Back” returns to the order: the customer is already selected.\nYou can open an existing card from the order with the “Customer Card” button.",
+   "important": "— If a customer with that name already exists, the app offers “Select existing” or “Change name”.\n— An archived customer cannot be picked this way: the app offers to restore them.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "advance",
+   "q": "Customer advance",
+   "short": "If a customer paid more than the order needs, you can keep the overpayment as the customer's advance and apply it to the next order.",
+   "where": "1. Order → “Payment” block. On an overpayment choose “Keep as client advance” or “Refund to client” (or “Decide later”).\n2. In another order of the same customer, the line “Client has a credit of …” appears under the “Customer” field. In the “Payment” block tap “Apply advance”.\n3. To pay the advance back in cash: customer card → “Refund advance”.\n4. A wrong operation can be undone: tap its row in the payments list.",
+   "important": "— The advance is shown as a green tag in the customer list and in the card.\n— In an order the payment is shown as two numbers: “Money received” and “Covered by advance”.\n— A transfer to the advance cannot be undone if that advance has already been applied to another order.\n— More about payment and documents is in the matching section.",
+   "plan": "Any",
+   "added": "999"
+  },
+  {
+   "id": "archive",
+   "q": "How to remove a customer: archive and delete",
+   "short": "A customer with history is not deleted but sent to the archive. The customer disappears from the list and from the choice in orders, while orders, documents and history stay.",
+   "where": "1. Customer card → “Archive”.\n2. If everything is closed, the window says “No open issues.” Confirm with “Archive”.\n3. The archive: the “Archive (N)” row above the customer list. Inside, the customer has a “Restore” button, and “← Back to active clients” leads back.",
+   "important": "— A customer cannot be archived while there is something unpaid, an advance, uncompleted (including future) orders, or completed orders without an invoice (in “By invoice” mode). The window shows “These must be resolved first:” with a list and “Go” buttons.\n— The “Archive” and “Restore” buttons are visible to staff with the delete permission.\n— You cannot create a new order for an archived customer: “Restore” first. If you create a customer with a name that is in the archive, the app offers to restore the archived one.\n— “Delete customer” remains only on an empty card (no orders, advance or invoices; a draft without payment does not count). Deleting cannot be undone, and the customer's special dates are deleted.\n— If a customer simply has not ordered for a long time, no archive is needed: they do not get in the way.",
+   "plan": "Any",
+   "added": "999"
+  }
+ ]
+}

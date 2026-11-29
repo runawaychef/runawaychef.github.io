@@ -28,14 +28,14 @@
  {
   "id": "clients",
   "order": 2,
-  "ready": false,
+  "ready": true,
   "title": {
    "ru": "Клиенты",
    "en": "Customers"
   },
   "desc": {
-   "ru": "карточка клиента, скидка, срок оплаты, история заказов",
-   "en": "client card, discount, payment term, order history"
+   "ru": "список и карточка клиента, скидка и срок оплаты, неоплаченное, аванс, календарь, особые даты, архив",
+   "en": "customer list and card, discount and payment term, unpaid amounts, advance, calendar, special dates, archive"
   }
  },
  {
