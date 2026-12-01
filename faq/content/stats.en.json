@@ -4,8 +4,8 @@
       "id": "access",
       "q": "What Analytics shows and who can open it",
       "short": "A summary of revenue, customers, products, profitability and ingredient usage. Available on the Full plan.",
-      "where": "The Analytics icon at the top. It is visible when the plan includes analytics and the employee has the Reports permission.",
-      "important": "— On Free and Light there is no icon. Plans are described in the Plans section.\n— The Profitability and Ingredients tiles, and profit in Revenue & profit, are visible only to staff who can view costs. Without that, the number of orders is shown instead of profit.\n— The owner grants permissions in the Team section.\n— Without access, tapping the icon shows a message that you have no access to analytics.",
+      "where": "The Analytics icon at the top. It is visible when the plan includes analytics and the employee has the View Reports and Statistics permission.",
+      "important": "— On Free and Light there is no icon. Plans are described in the Plans section.\n— The Profitability and Ingredients tiles, and profit in Revenue & profit, are visible only to staff who can view costs. Without that, the number of orders is shown instead of profit.\n— The owner grants permissions in the Team section.\n— The permission closes Analytics and the amount in a cancelled order view; it does not limit creating orders.",
       "plan": "Full",
       "added": "999"
     },
@@ -41,7 +41,7 @@
       "q": "Top products",
       "short": "Which products brought in the most money and how many were sold.",
       "where": "The Top products tile. Same periods as Customers, Month by default.",
-      "important": "— Shown for each product: amount, quantity and share. Tap a row to expand details.\n— Eight products are shown; Show all opens the rest. There is a search by name.\n— The amount is price times quantity of order items, before the order discount.",
+      "important": "— Shown for each product: amount, quantity and share. Tap a row to expand details.\n— Eight products are shown; Show all opens the rest. There is a search by name.\n— The amount is based on order items after the order discount, including VAT if the bakery is a VAT payer.",
       "plan": "Full",
       "added": "999"
     },
@@ -68,7 +68,7 @@
       "q": "Which orders count, and why numbers differ from other screens",
       "short": "Analytics counts saved, non-cancelled orders by order date, in any status.",
       "where": "Applies on every Analytics page.",
-      "important": "— Not counted: drafts and cancelled orders.\n— An order falls into its month and year by its own date, not the payment date. Payments are not part of analytics.\n— Revenue and Customers include VAT if the bakery is a VAT payer. Profit and margin are without VAT. Top products is by items, before the order discount.\n— So totals can differ from the Documents tiles and the dashboard, which count payments and invoices.\n— In countries without VAT, all amounts are simply without tax.",
+      "important": "— Not counted: drafts and cancelled orders.\n— An order falls into its month and year by its own date, not the payment date. Payments are not part of analytics.\n— Revenue, Customers and Top products include VAT if the bakery is a VAT payer. Profit and margin are without VAT. Priced materials sold with an order are not part of Top products, so its total can be lower than revenue.\n— So totals can differ from the Documents tiles and the dashboard, which count payments and invoices.\n— In countries without VAT, all amounts are simply without tax.",
       "plan": "Full",
       "added": "999"
     },

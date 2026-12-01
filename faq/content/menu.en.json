@@ -23,7 +23,7 @@
    "q": "How to fill in a recipe",
    "short": "A recipe is a list of ingredients and their quantities for one batch of the product.",
    "where": "Menu → product → “Recipe (Per Batch)”.\n1. Start typing in the “Ingredient” field and choose from the list. A semi-finished product can be chosen too: it has “(semi-finished item)” in its name.\n2. Enter the quantity (in the unit of the ingredient itself: grams, millilitres, pieces).\n3. Tap “+ Add”.\n4. Tap a row to change its quantity.",
-   "important": "— The ingredient you need is missing: type its name and a green create button appears under the field. The “New ingredient” window opens: name, package price and size, unit.\n— A recipe row can be deleted if you have the delete permission.\n— Each row shows its cost at the current unit price.",
+   "important": "— The ingredient you need is missing: type its name and a green create button appears under the field. The “New ingredient” window opens: name, package price and size, unit.\n— Deleting a recipe row needs the Edit Menu and Recipes and Delete and cancel permissions. Without the first one the recipe is view-only.\n— Each row shows its cost at the current unit price.",
    "plan": "Any",
    "added": "999"
   },
@@ -59,7 +59,7 @@
    "q": "The “Recipe Complete” and “Track stock continuously” checkboxes",
    "short": "The first is a reminder to you that the recipe is ready. The second includes the product in inventory analytics (Full).",
    "where": "Menu → product → the two checkboxes under the totals.",
-   "important": "— “Recipe Complete” calculates and blocks nothing. While it is unchecked, the product has a warning mark in the list.\n— It clears itself if you delete a recipe row. If you add or change a row, clear and check it yourself.\n— “Track stock continuously” (Full plan): the product goes into the “days left” forecast and the shortage warnings. Stock is always written off, whatever this checkbox says.",
+   "important": "— “Recipe Complete” calculates and blocks nothing. While it is unchecked, the product has a warning mark in the list.\n— It clears itself on any change to the recipe contents: adding, changing or deleting a row, or copying a recipe. This works for products and semi-finished products. Batch yield and “Other costs” do not clear it.\n— “Track stock continuously” (Full plan): the product goes into the “days left” forecast and the shortage warnings. Stock is always written off, whatever this checkbox says.",
    "plan": "Any",
    "added": "999"
   },
@@ -94,7 +94,7 @@
    "id": "archive",
    "q": "How to remove a product: archive and delete",
    "short": "A product with no orders can be deleted. If it has been in orders, it goes to the archive.",
-   "where": "Menu → product → “Delete menu item” (the delete permission is needed).\nArchive: at the bottom of the list, “Archive (N)”. Tap the line to open it, then “Restore” on a product.",
+   "where": "Menu → product → “Delete menu item” (needs Edit Menu and Recipes and Delete and cancel).\nArchive: at the bottom of the list, “Archive (N)”. Tap the line to open it, then “Restore” on a product.",
    "important": "— Deleting is irreversible: the recipe is deleted, orders with this product stay but lose their link to it, and their documents will have no unit of measure.\n— If the product is already in orders, the button offers “Archive”. It cannot be archived while it is in unfinished orders: the app lists them with a “Go there” button.\n— An archived product disappears from pickers in new orders but stays in old orders and documents.\n— “Restore” brings the product back and offers to restore its ingredients if they are archived.",
    "plan": "Any",
    "added": "999"

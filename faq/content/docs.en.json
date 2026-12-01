@@ -14,7 +14,7 @@
       "q": "How to add a payment",
       "short": "Payments are added in the order. Partial payments are fine: the app calculates Paid and Remaining.",
       "where": "1. Open a saved order → Payment block → “+ Add payment”. Or tap the payment pill on the order card in the list, or swipe the card right → “Pay”.\n2. Enter the amount, payment method (Cash, Card, Bank Transfer), date and, if needed, a note.\n3. Save.\n4. For the remainder in one tap: “Pay Remaining”.",
-      "important": "— A new, unsaved order has no payments: payment and documents appear after the order is saved.\n— Records are listed in “History (N)”. Tap a record to edit it. Only staff with the delete permission can delete it.\n— A partial payment sets the status to Partially paid.\n— If you change the order after payment, a gold line appears under the payment showing the amount at the time of payment and the current one, with what is left to pay or the overpayment.",
+      "important": "— A new, unsaved order has no payments: payment and documents appear after the order is saved.\n— Records are listed in “History (N)”. Tap a record to edit it. Only staff with the Delete and cancel permission can delete it.\n— A partial payment sets the status to Partially paid.\n— If you change the order after payment, a gold line appears under the payment showing the amount at the time of payment and the current one, with what is left to pay or the overpayment.",
       "plan": "Any",
       "added": "999"
     },

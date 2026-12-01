@@ -14,7 +14,7 @@
       "q": "Shared device or personal sign-in",
       "short": "An employee can work from your phone under their own name, or from their own phone with their own email.",
       "where": "In the Staff & Permissions list each employee has a label: Owner, Personal Sign-In or Shared Device.",
-      "important": "— Shared Device: a record without an email. You sign in on one phone and pick the employee from a list.\n— Personal Sign-In: the employee registers with their own email and works from their own phone. They do not have to pick an employee at sign-in.\n— The kind depends on whether you enter an email when creating the record. It cannot be changed later: create a new employee instead.",
+      "important": "— Shared Device: a record without an email. You sign in on one phone and pick the employee from a list.\n— Personal Sign-In: the employee registers with their own email and works from their own phone. They do not have to pick an employee at sign-in.\n— The record type depends on whether an email was entered when it was created, and it cannot be changed later. To give a personal login, add the employee again with an email, then archive or delete the old record.",
       "plan": "Full",
       "added": "999"
     },
@@ -32,7 +32,7 @@
       "q": "What the permissions mean",
       "short": "Five checkboxes decide what an employee can see and do. The owner always has every permission.",
       "where": "Employee card → Permissions.",
-      "important": "— View Cost and Margin: the employee sees cost, profit and margin. Without it those figures are hidden.\n— Delete orders and customers: deleting and cancelling orders, the orders trash, deleting customers, products, ingredients, payment records and price history. Without it there are no delete buttons.\n— View Reports and Statistics: opens Analytics (Full plan).\n— Team & Access: the employee sees the team list, invites new people (and sets their permissions) and deletes employees. Only the owner can grant or remove this permission.\n— Manage Inventory and Products: the description of this permission will be added later.",
+      "important": "— View Cost and Margin: the employee sees cost, profit and margin. Without it everything calculated in the menu and semi-finished products is hidden (cost, profit, margin, recipe row costs, the semi-finished product's cost, cost charts), as well as the whole “Other costs” block. Ingredient purchase prices and price history stay visible.\n— Delete and cancel: deleting and cancelling orders, the orders trash, order items and packaging, customers (delete and archive), products, semi-finished products, ingredients, recipe rows, payment records and price history. Without it there are no delete buttons. Exception: anyone can remove items and packaging from a draft with no payments or documents.\n— View Reports and Statistics: opens Analytics (Full plan).\n— Team & Access: the employee sees the team list, invites new people (and sets their permissions) and deletes employees. Only the owner can grant or remove this permission.\n— Edit Menu and Recipes: without it, products, selling prices, recipes and semi-finished products are view-only: no creating, copying, archiving, restoring, deleting, or changing settings, photo, recipe, “Other costs”, shelf life or main ingredient. Receiving stock, write-offs, stock count and making semi-finished products are open to everyone. The box is off by default. Deleting in the menu and recipes needs both this permission and Delete and cancel.",
       "plan": "Full",
       "added": "999"
     },
@@ -68,7 +68,7 @@
       "q": "What only the owner sees and does",
       "short": "Some settings are owner-only, regardless of employee permissions.",
       "where": "Settings.",
-      "important": "— Business Information, the payment mode, VAT payer, and changing the plan.\n— The Activity Log (Full plan).\n— Demo data, resetting the bakery data, deleting the account.\n— Granting and removing Team & Access, and changing existing employees' permissions.\n— The owner cannot be restricted, deleted or archived.",
+      "important": "— Business Information, the payment mode, VAT payer, and changing the plan.\n— The Activity Log (Full plan).\n— Demo data, bakery data reset, the request to delete the bakery account (an employee with a personal sign-in can request deletion of their own account only).\n— Granting and removing Team & Access, and changing existing employees' permissions.\n— The owner cannot be restricted, deleted or archived.",
       "plan": "Full",
       "added": "999"
     }

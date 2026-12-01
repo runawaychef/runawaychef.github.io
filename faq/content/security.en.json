@@ -28,20 +28,11 @@
       "added": "999"
     },
     {
-      "id": "download",
-      "q": "Download Backup: what is in the file",
-      "short": "The button downloads a JSON file with products, customers and orders to your device.",
-      "where": "Settings → Data Management → Download Backup.",
-      "important": "— Products: name and price.\n— Customers: name, contact, discount.\n— Orders: customer, date, status, discount, items, notes; cancelled ones too.\n— Inventory, recipes, payments and documents are not in the file.\n— The file cannot be loaded back into the app: it is a copy for your own records.",
-      "plan": "Any",
-      "added": "999"
-    },
-    {
       "id": "restore",
       "q": "Deleted something by mistake: can it be restored",
       "short": "Orders stay in the trash for 30 days. Customers, products and employees can be archived instead of deleted.",
       "where": "Orders: Settings → Data Management → Deleted Orders. Archive: in the customer, product or employee card.",
-      "important": "— An order from the trash can be restored or deleted forever; after 30 days it is removed automatically. More in the Orders section.\n— If a customer has orders or advance payments, the app offers the archive instead of deleting.\n— In inventory, records are not deleted: a mistake is fixed with a new adjustment, and a surplus is set to zero.\n— If nothing helps, write to support (Contact Us in About Simple Bake).",
+      "important": "— An order from the trash can be restored or deleted forever; after 30 days it is removed automatically. More in the Orders section.\n— If a customer has saved orders or an advance, the app offers the archive instead of deleting.\n— In inventory, records are not deleted: a mistake is fixed with a new adjustment, and a surplus is set to zero.\n— If nothing helps, write to support (Contact Us in About Simple Bake).",
       "plan": "Any",
       "added": "999"
     },
@@ -57,9 +48,9 @@
     {
       "id": "delete",
       "q": "How to delete your account",
-      "short": "The account is deleted on request to support. The owner sends the request.",
+      "short": "The account is deleted on request to support. The owner asks to delete the bakery; an employee with a personal sign-in asks to delete only their own account.",
       "where": "Settings → Team & Access → Delete Account → Send deletion request.",
-      "important": "— Your mail app opens with a ready letter containing the bakery name and number. You need to send it.\n— All organization data will be deleted: orders, customers, products, inventory and the activity log. This cannot be undone.\n— The request is processed manually; data is deleted within 30 days after the request is confirmed, except where the law requires keeping it.\n— From backups the data leaves when their retention period ends (up to 12 months).\n— If you only want to clear the data and keep working, use the data reset.",
+      "important": "— A ready email to support opens. You need to send it yourself. If your email app did not open, write to simplebake.support@gmail.com from the address you registered with.\n— Owner's request: the account and the bakery data are deleted — orders, customers, documents, payments, menu, stock, employees, photos and settings. They cannot be restored.\n— The request is processed manually; data is deleted within 30 days after the request is confirmed. Information we are required by law to keep may be retained longer.\n— From backups the data leaves when their retention period ends (up to 12 months).\n— Deleting the account does not cancel a paid subscription: cancel it first (Settings → Plan).\n— Employee with a personal sign-in: only their own account is deleted, the bakery data stays with the owner. On a shared device with an employee selected there is no button.\n— If you only want to clear the data and keep working, use the data reset.",
       "plan": "Any",
       "added": "999"
     }

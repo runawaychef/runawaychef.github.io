@@ -5,7 +5,7 @@
       "q": "What's in Settings and where to find it",
       "short": "All app settings are on one screen. Some items are only for the owner or only on the Full plan.",
       "where": "The Settings icon at the top of the screen.",
-      "important": "— At the top: the interface language, the current employee (Switch button) and Plan.\n— Business Information is owner-only. It holds the name, country, details, logo and payment mode.\n— Team & Access: staff, Switch Staff Member, Sign out, Delete Account. See the Team and Data and security sections.\n— Push notifications and Customers' special dates are on the Full plan.\n— Data Management: Download Backup, Activity Log, Deleted Orders, demo data and reset.\n— About Simple Bake: version, documents, Contact Us, FAQ.\n— How to change the language and start the App tour is in the Getting started section.",
+      "important": "— At the top: the interface language, the current employee (Switch button) and Plan.\n— Business Information is owner-only. It holds the name, country, details, logo and payment mode.\n— Team & Access: staff, Switch Staff Member, Sign out, Delete Account. See the Team and Data and security sections.\n— Push notifications and Customers' special dates are on the Full plan.\n— Data Management (trash and data): Activity Log, Deleted Orders, demo data and reset.\n— About Simple Bake: version, documents, Contact Us, FAQ.\n— How to change the language and start the App tour is in the Getting started section.",
       "plan": "Any",
       "added": "999"
     },

@@ -40,7 +40,7 @@
    "id": "card",
    "q": "What is in the order card",
    "short": "The card has a header, items, totals, payment and documents. Changes to a saved order are saved automatically.",
-   "where": "Tap an order in the list.\n1. The header opens collapsed: customer, date, status, comment and the customer's advance, if there is one. “Details” opens all the fields, “Collapse” folds it back.\n2. Fields: “Customer”, “Date”, “Status”, “Discount (%)”, “Staff”, “Pay by”, “Order Notes”. A VAT payer also has “VAT Exempt for This Order”.\n3. Items: tap a row to change the product, quantity or price. The bin icon on a row is visible with the delete permission.\n4. At the bottom: “Total Items”, “Items Total”, discount, VAT (for a VAT payer), “Total due”.",
+   "where": "Tap an order in the list.\n1. The header opens collapsed: customer, date, status, comment and the customer's advance, if there is one. “Details” opens all the fields, “Collapse” folds it back.\n2. Fields: “Customer”, “Date”, “Status”, “Discount (%)”, “Staff”, “Pay by”, “Order Notes”. A VAT payer also has “VAT Exempt for This Order”.\n3. Items: tap a row to change the product, quantity or price. The bin icon on a row is visible with the Delete and cancel permission, and in a draft with no payments or documents to everyone.\n4. At the bottom: “Total Items”, “Items Total”, discount, VAT (for a VAT payer), “Total due”.",
    "important": "— A new, not yet saved order is fully open. While it is a draft it has no payment or documents: “Payment and documents appear after you save the order.”\n— Cost and profit are visible if the employee has access to costs.\n— The “Customer Card” button opens the customer, and “Back” returns to this same order.",
    "plan": "Any",
    "added": "999"
@@ -67,7 +67,7 @@
    "id": "trash",
    "q": "How to delete an order and bring it back from the trash",
    "short": "An order without payments can be deleted to the trash and brought back within 30 days.",
-   "where": "1. Delete: swipe the card left → “Delete”, or “Delete” at the top of the open order (the delete permission is needed). A completed order has no “Delete” swipe, delete it from its card.\n2. Trash: Settings → “Deleted Orders”. Tap an order: “Restore order” or “Delete forever”.",
+   "where": "1. Delete: swipe the card left → “Delete”, or “Delete” at the top of the open order (the Delete and cancel permission is needed). A completed order has no “Delete” swipe, delete it from its card.\n2. Trash: Settings → “Deleted Orders”. Tap an order: “Restore order” or “Delete forever”.",
    "important": "— An order without payment records can be deleted in any status. With a payment it cannot: the app names the reason.\n— An order with an invoice or delivery note (and no payment) can be moved to the trash and restored, but it is never erased for good: it carries the mark “Kept: it has invoice #…”.\n— An order stays in the trash for 30 days, then, if it has no payments or documents, it is erased by itself.\n— A restored order writes products and packaging off from stock again. If that fails, the app tells you: check the stock with an inventory count.\n— For how deleting differs from cancelling, see the item “How cancelling an order differs from deleting it”.",
    "plan": "Any",
    "added": "999"
@@ -76,7 +76,7 @@
    "id": "cancel",
    "q": "How to cancel an order",
    "short": "Cancelling closes an order the customer backed out of: you decide what to do with the money and the stock.",
-   "where": "Open a saved order → “Cancel order” at the bottom (the delete permission is needed).\n1. If the order had payments, for the amount choose “Refund” (and how you return the money), “To customer credit” (the order needs a customer) or “Keep the deposit”. You can split the amount (“Split the amount”).\n2. If products were written off for the order: “Return to stock” or “Keep written off”.\n3. “Next”: check the summary window and confirm.",
+   "where": "Open a saved order → “Cancel order” at the bottom (the Delete and cancel permission is needed).\n1. If the order had payments, for the amount choose “Refund” (and how you return the money), “To customer credit” (the order needs a customer) or “Keep the deposit”. You can split the amount (“Split the amount”).\n2. If products were written off for the order: “Return to stock” or “Keep written off”.\n3. “Next”: check the summary window and confirm.",
    "important": "— A cancellation cannot be undone.\n— You can find a cancelled order in the “Payment” filter → “Cancelled” and in the customer card, open and copy it, but not change it.\n— For a detailed comparison with deleting, see the item “How cancelling an order differs from deleting it”.",
    "plan": "Any",
    "added": "999"
