@@ -1,6 +1,110 @@
 [
  {
   "date": {
+   "ru": "23 декабря 2026",
+   "en": "23 December 2026"
+  },
+  "items": [
+   {
+    "build": "1109",
+    "tag": {
+     "ru": "Главный экран",
+     "en": "Home"
+    },
+    "title": {
+     "ru": "Выручка за месяц открывается",
+     "en": "The Revenue tile opens a month screen"
+    },
+    "text": {
+     "ru": "Плитка «Выручка» открывает экран месяца: число заказов, на Full ещё график по неделям и «Топ-3». Без права «Просмотр отчётов и статистики» сумма скрыта. Суммы показаны с копейками.",
+     "en": "The Revenue tile opens a month screen: the number of orders and, on Full, a weekly chart and Top 3. Without the View Reports and Statistics permission the amount is hidden. Amounts are shown with cents."
+    },
+    "section": "dashboard"
+   },
+   {
+    "build": "1107",
+    "tag": {
+     "ru": "Документы",
+     "en": "Documents"
+    },
+    "title": {
+     "ru": "«Заказ изменён после отправки» при замене изделия",
+     "en": "“Order changed after sending” when a product is replaced"
+    },
+    "text": {
+     "ru": "Если в заказе с отправленным документом заменили изделие, даже с той же ценой и количеством, заказ получает пометку «Заказ изменён после отправки».",
+     "en": "If a product is replaced in an order whose document was already sent, even with the same price and quantity, the order is marked “Order changed after sending”."
+    },
+    "section": "docs"
+   },
+   {
+    "build": "1075",
+    "tag": {
+     "ru": "Заказы",
+     "en": "Orders"
+    },
+    "title": {
+     "ru": "Доставка в заказе",
+     "en": "Delivery in the order"
+    },
+    "text": {
+     "ru": "В заказе появилось поле «Доставка» (без налога) и галка «В счёт клиенту». Доставка печатается в счёте, накладной и подтверждении последней строкой. Скидка клиента на неё не действует.",
+     "en": "The order has a new “Delivery” field (without tax) and an “Include in client invoice” switch. Delivery is printed as the last line of the invoice, delivery note and confirmation. The customer discount does not apply to it."
+    },
+    "section": "orders"
+   },
+   {
+    "build": "1027",
+    "tag": {
+     "ru": "Меню",
+     "en": "Menu"
+    },
+    "title": {
+     "ru": "Рецепты в чашках и ложках (США и Канада)",
+     "en": "Recipes in cups and spoons (US and Canada)"
+    },
+    "text": {
+     "ru": "В США и Канаде у ингредиента можно указать «1 чашка = …», а в рецепте выбирать чашки, столовые и чайные ложки. Цены на вес можно задавать за фунт. Подсказки по граммам примерные.",
+     "en": "In the US and Canada you can set “1 cup =” for an ingredient and pick cups, tablespoons and teaspoons in a recipe. Prices by weight can be set per pound. The gram hints are approximate."
+    },
+    "section": "menu"
+   },
+   {
+    "build": "1021",
+    "tag": {
+     "ru": "Документы",
+     "en": "Documents"
+    },
+    "title": {
+     "ru": "США и Канада: налог с продаж и GST/HST",
+     "en": "US and Canada: sales tax and GST/HST"
+    },
+    "text": {
+     "ru": "В списке стран появились США и Канада. Налог выключен по умолчанию, ставку вводите сами. Документы для этих стран выставляются на английском.",
+     "en": "The US and Canada are now in the country list. Tax is off by default and you enter the rate yourself. Documents for these countries are issued in English."
+    },
+    "section": "docs"
+   },
+   {
+    "build": "1018",
+    "tag": {
+     "ru": "Склад",
+     "en": "Stock"
+    },
+    "title": {
+     "ru": "«Редкая позиция» и срок годности в заказе (Full)",
+     "en": "“Rarely used item” and expiry in the order (Full)"
+    },
+    "text": {
+     "ru": "Редкую позицию можно отметить в карточке: она не краснеет из-за низкого остатка. Срок годности проверяется при сохранении заказа.",
+     "en": "You can mark an item as rarely used: it does not turn red from low stock. Expiry dates are checked when you save an order."
+    },
+    "section": "stock"
+   }
+  ]
+ },
+ {
+  "date": {
    "ru": "28 ноября 2026",
    "en": "28 November 2026"
   },
