@@ -14,7 +14,7 @@
       "q": "Business Information: name, country, currency",
       "short": "The bakery's main details. Only the owner sees them. Changes save automatically; there is no Save button.",
       "where": "Settings → Business Information → the Bakery block.",
-      "important": "— Fill in Bakery name, Country, Bakery time zone and Currency.\n— When you choose a country, the currency and VAT rate fill in automatically, and the time zone does too if it is not set yet. You can change all of them by hand.\n— Contacts, details and bank appear only after you choose a country.\n— The name is shown at the top of the app and in documents.",
+      "important": "— Fill in Bakery name, Country, Bakery time zone and Currency.\n— When you choose a country, the currency and tax rate fill in automatically, and the time zone does too if it is not set yet. You can change all of them by hand.\n— The country sets how dates are written in the app: MM/DD/YYYY in the US, YYYY-MM-DD in Canada and Lithuania, DD/MM/YYYY in the United Kingdom and the UAE, DD.MM.YYYY in other countries. In the US and Canada pounds and cups also appear.\n— If your country has several tax rates for food and baked goods, a “Tax by product” list appears under the rate field. The app keeps it, and the first rate comes from the field above. You pick the right rate in the product card.\n— Contacts, details and bank appear only after you choose a country.\n— The name is shown at the top of the app and in documents.",
       "plan": "Any",
       "added": "999"
     },
@@ -49,8 +49,8 @@
       "id": "payvat",
       "q": "Payment mode and VAT",
       "short": "Payment mode and VAT are set in the same place, in Business Information. Owner only.",
-      "where": "Business Information → Documents and payment, VAT payer, VAT Rate (%).",
-      "important": "— The payment mode (By order or By invoice) and Keep records from date are described in the Documents and payment section.\n— Not every country has VAT. Turn on VAT payer only if your country has VAT and the bakery pays it. Sales tax (US, Canada) is not supported yet.\n— VAT payer since sets the date from which orders include VAT.",
+      "where": "Business Information → Documents and payment, VAT payer, VAT Rate (%). In the US and Canada they are called “I charge sales tax” and “Sales tax rate (%)” (in Canada “I charge GST/HST”).",
+      "important": "— The payment mode (By order or By invoice) and Keep records from date are described in the Documents and payment section.\n— Not every country has VAT. Turn on VAT payer only if your country has VAT and the bakery pays it. In the US and Canada, sales tax (GST/HST) stands in its place: the same switch and the same rate.\n— VAT payer since sets the date from which orders include VAT.\n— The rate is written into every order and does not change by itself. If you change the rate, the “Update VAT rate in past orders” button recalculates orders from a date you pick. Orders with a payment or a document are not changed: check them by hand. The button is for the owner only.",
       "plan": "Any",
       "added": "999"
     },
@@ -59,7 +59,7 @@
       "q": "Push notifications (Full plan)",
       "short": "Your phone tells you about new orders and sends daily summaries.",
       "where": "Settings → Push notifications → Receive notifications on this device.",
-      "important": "— Notifications are turned on for each device separately.\n— Choose what to receive: New orders and Daily summaries (Today & Tomorrow).\n— When you turn them on, the phone asks for permission. If notifications are blocked, enable them in the phone or browser settings and try again.\n— If the device or browser does not support push, the item says notifications are not available.\n— On Free and Light the switch is replaced with On the Full plan.",
+      "important": "— Notifications are turned on for each device separately.\n— Choose what to receive: New orders and Daily summaries (Today & Tomorrow).\n— When you turn them on, the phone asks for permission. If notifications are blocked, enable them in the phone or browser settings and try again.\n— If the device or browser does not support push, the item says notifications are not available.\n— On Free and Light the switch is replaced with On the Full plan.\n— Summaries follow the bakery time zone: Today at 8:00, Tomorrow at 19:00 the evening before. The owner and employees with the View Reports and Statistics permission see the amount in them.\n— A phone’s subscription belongs to one bakery: notifications come from the bakery you signed in to last. Notifications from another bakery arrive after you sign in to it. The notification does not show the bakery name.",
       "plan": "Full",
       "added": "999"
     },

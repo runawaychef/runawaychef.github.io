@@ -5,7 +5,7 @@
    "q": "What is on the “Inventory” page",
    "short": "Here are the stock levels of everything you use. At the top there is a search and three tabs: “Ingredients”, “Semi-finished Products”, “Packaging”.",
    "where": "Bottom menu → “Inventory”.",
-   "important": "— Ingredients and packaging share one page, semi-finished products have their own tab.\n— The search and tabs are pinned at the top and stay in place when you scroll.\n— On the Full plan there is an “All / Needs attention” filter and a 7, 30 or 90 day period. Next to the stock you see “Stock until ≈ date” or “Short from date”.\n— Tap an item to open its card. Swipe a card left for “Copy”.\n— New item: the “+” button.",
+   "important": "— Ingredients and packaging share one page, semi-finished products have their own tab.\n— The search and tabs are pinned at the top and stay in place when you scroll.\n— On the Full plan there is an “All / Needs attention” filter and a 7, 30 or 90 day period. Next to the stock you see “Stock until ≈ date” or “Short from date”.\n— Tap an item to open its card. Swipe a card left for “Copy”.\n— New item: the “+” button.\n— On the Full plan an ingredient, packaging and a semi-finished product have a “Rarely used item” switch (see “What if there are not enough ingredients”). Such an item shows a “rare” tag next to its name.",
    "plan": "Any",
    "added": "999"
   },
@@ -50,7 +50,7 @@
    "q": "Stock history, batches and prices",
    "short": "The ingredient card shows where the stock came from and how the price changed.",
    "where": "Ingredient card:\n1. “Stock history”: purchases, write-offs, counts.\n2. “Stock by batch”: what is left of each purchase. Batches are used in order, first in, first out.\n3. “Price trend” (30 days, 90 days, All) and “Price history”.",
-   "important": "— An entry in “Stock history” cannot be edited or deleted. Fix a mistake with a new entry: “Write off” or “Inventory count”.\n— A batch has no “Delete” button. To remove leftover stock, open the batch, enter 0 and tap “Save”: the batch stays, with zero.\n— In the batch window you can fix the balance and the price.",
+   "important": "— An entry in “Stock history” cannot be edited or deleted. Fix a mistake with a new entry: “Write off” or “Inventory count”.\n— A batch has no “Delete” button. To remove leftover stock, open the batch, enter 0 and tap “Save”: the batch stays, with zero.\n— In the batch window you can fix the balance and the price.\n— If a write-off is tied to an order, “Stock history” shows that order’s number.",
    "plan": "Any",
    "added": "999"
   },
@@ -67,8 +67,8 @@
    "id": "shortage",
    "q": "What if there are not enough ingredients",
    "short": "The app warns you but does not stop you from saving the order.",
-   "where": "1. In a saved order: a red block “Not enough ingredients”.\n2. In a draft, when saving: a window with “Save anyway” and “Back”.\n3. In the order list (Full): a capsule “⚠ Short: …”.",
-   "important": "— It is a warning, not a ban.\n— On Full a red dot on “Inventory” and on the tab shows where there is a shortage. The dot on “Packaging” appears when packaging is short.",
+   "where": "1. In a saved order: a red block “Not enough ingredients”.\n2. In a new order, when saving: a “Not enough ingredients” window (on Full with an “Expiry date” block too) with “Save anyway” and “Back”.\n3. In the order list (Full): a capsule “⚠ Short: …”.",
+   "important": "— It is a warning, not a ban.\n— On Full a red dot on “Inventory” and on the tab shows where there is a shortage. The dot on “Packaging” appears when packaging is short.\n— “Rarely used item” (Full): a switch in the ingredient, packaging and semi-finished product card. Such an item does not turn red from low stock and is left out of the counters and red dots. Warnings about a shortage for a particular order and about expiry dates stay.\n— If an order lacks a rarely used ingredient for a new batch of a semi-finished product, the order shows a line “Not enough for “…”: …”.",
    "plan": "Any",
    "added": "999"
   },
@@ -77,7 +77,7 @@
    "q": "Packaging",
    "short": "Packaging means boxes, liners, stickers, ribbons. It is written off from stock when you add it to an order.",
    "where": "1. Inventory → “Packaging” tab → “+”.\n2. In the card set the selling price per unit.\n3. In an order: the “Order packaging” block → “+ Add”.",
-   "important": "— Price above zero: packaging goes on the invoice as a separate line and counts as revenue (VAT and the order discount apply as usual).\n— Price 0: packaging is written off and counted in the order cost, but the customer is not charged.\n— Packaging is not in recipes and is not part of a product's cost.\n— A copy of an order carries its packaging.\n— Gloves, baking paper and cleaning products do not need to be added here.",
+   "important": "— Price above zero: packaging goes on the invoice as a separate line and counts as revenue (VAT and the order discount apply as usual).\n— Price 0: packaging is written off and counted in the order cost, but the customer is not charged.\n— Packaging is not in recipes and is not part of a product's cost.\n— A copy of an order carries its packaging.\n— Gloves, baking paper and cleaning products do not need to be added here.\n— Packaging, like ingredients, has the “Rarely used item” switch (Full).",
    "plan": "Any",
    "added": "999"
   },
@@ -95,7 +95,7 @@
    "q": "Expiry dates",
    "short": "On the Full plan the app watches “Best before” and tells you what is about to spoil.",
    "where": "1. “Best before” is set when you record a purchase or produce a batch. It is shown in “Stock by batch”.\n2. On the home screen, in the inventory tile: “Expiry dates: N soon · expired: M” or “Expiry dates: all good”.\n3. Items expiring within 3 days and expired ones go to the “Needs attention” filter.",
-   "important": "— On Light expiry dates are locked.\n— If a product you add to an order has an expired ingredient, the app tells you and the item is still added: nothing is blocked.",
+   "important": "— On Light expiry dates are locked.\n— There is no separate window when you add a product to an order. When you save the order, expiry dates are checked together with stock: one window with “Not enough ingredients” and “Expiry date”. A batch’s date is compared with the order date, nothing is blocked. In a saved, not completed order the same is shown in the red block of the card.\n— “Rarely used item” does not switch expiry warnings off.",
    "plan": "Any",
    "added": "999"
   },

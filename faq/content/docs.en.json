@@ -40,7 +40,7 @@
       "id": "confirmation",
       "q": "Order confirmation (“By order” mode)",
       "short": "A short document for the client: what was ordered, the amount and how much is paid. It is not an invoice or a receipt.",
-      "where": "Open the order → “Send order confirmation”. Or in the list: swipe the card right → send.\nAt the bottom: Share (PDF), Send by email (if the client has an email), Save PDF.",
+      "where": "Open the order → “Send order confirmation”. Or in the list: swipe the card right → Send.\nAt the bottom: Preview (print, send or save the document), Share (PDF), Send by email (if the client has an email).",
       "important": "— The document shows the bakery details, “Order confirmation №” with the order number, date, client, items, discount, VAT (if applied), total, and a Paid or Due line as of today.\n— A note at the bottom says it confirms the order and is not an invoice, tax invoice or cash receipt.\n— If the order changed after sending, a banner shows the old and new totals. Tap “Update confirmation” and send it again.\n— A sent confirmation shows a “Sent to client · method · date” banner.",
       "plan": "Any",
       "added": "999"
@@ -49,8 +49,8 @@
       "id": "invoice",
       "q": "Invoice and delivery note (“By invoice” mode)",
       "short": "An invoice requests payment, a delivery note confirms handover. Both are prepared and sent on one screen.",
-      "where": "Open the order → “Prepare and send document”. The “Prepare and send documents” screen opens.\n1. “What to send”: tick Invoice, Delivery note or both.\n2. Check the dates: invoice date, due date, delivery note date.\n3. Choose how to send (see “How to send a document”) and press the button at the bottom.",
-      "important": "— The invoice date defaults to today, within the order's year. Due date = invoice date plus the client's payment term; you can change it. The delivery note date defaults to the order date.\n— Numbers are assigned on issue: INV-… for invoices, DN-… for delivery notes. Numbering runs per year, taken from the document date.\n— The very first document gets number 0001. The app warns you: if you are still testing, first use “Reset all bakery data” in Settings.\n— “Preview” shows the document without saving.\n— A document for the previous year can be issued until January 15. After that the order stays without a document, but payments can still be added.\n— When you mark an order Completed, the app may offer to issue a document.",
+      "where": "Open the order → “View and send document” (if a document is already issued, the button reads “Manage document”). The “Prepare and send documents” screen opens.\n1. “What to send”: tick Invoice, Delivery note or both.\n2. Check the dates: invoice date, due date, delivery note date.\n3. Choose how to send (see “How to send a document”) and press the button at the bottom.",
+      "important": "— The invoice date defaults to today, within the order's year. Due date = invoice date plus the client's payment term; you can change it. The delivery note date defaults to the order date.\n— Numbers are assigned on issue: INV-… for invoices, DN-… for delivery notes. Numbering runs per year, taken from the document date.\n— The very first document gets number 0001. The app warns you: if you are still testing, first use “Reset all bakery data” in Settings.\n— “Preview” shows the document without saving.\n— If the order has delivery, it is printed in the document as the last line, “Delivery”. The client discount does not apply to delivery.\n— A document for the previous year can be issued until January 15. After that the order stays without a document, but payments can still be added.\n— When you mark an order Completed, the app may offer to issue a document.",
       "plan": "Any",
       "added": "999"
     },
@@ -68,7 +68,7 @@
       "q": "Consolidated invoice: one invoice for several orders",
       "short": "For regular clients you can combine several orders into one invoice for a period.",
       "where": "“Prepare and send documents” → Invoice (per order / per period) → “Consolidated for a period”.\n1. In “Orders in invoice” tick the orders. You can pick days or a period in the calendar.\n2. Issue and send it like a normal invoice.\n3. To cancel: Documents → open the consolidated invoice → “Cancel invoice”.",
-      "important": "— A consolidated invoice can include saved orders of one client and one year.\n— If an order already has its own invoice, the app warns that the client may pay twice. If it already has payments, it cannot be included.\n— You cannot mix orders with and without VAT (before and after the “VAT payer since” date): make two invoices.\n— Delivery notes stay per order.\n— After cancelling, the orders are freed and the number is not reused.\n— Payment: in an order from a consolidated invoice the payment window offers “By invoice №” or “This order only”. The amount is applied from the oldest order to the newest.\n— You can delete a payment for the whole invoice or a single record.",
+      "important": "— A consolidated invoice can include saved orders of one client and one year.\n— If an order already has its own invoice, the app warns that the client may pay twice. If it already has payments, it cannot be included.\n— A consolidated invoice can combine orders with one tax rate only. If the rates differ or not all orders have tax, make several invoices.\n— Delivery notes stay per order.\n— After cancelling, the orders are freed and the number is not reused.\n— Payment: in an order from a consolidated invoice the payment window offers “By invoice №” or “This order only”. The amount is applied from the oldest order to the newest.\n— You can delete a payment for the whole invoice or a single record.",
       "plan": "Any",
       "added": "999"
     },
@@ -77,7 +77,7 @@
       "q": "The order changed after the document was sent",
       "short": "An issued document does not change by itself. If the order changed, send the document again.",
       "where": "Order card: a gold line “Order changed after sending: …”. Send screen: badge “Changed after sending”.",
-      "important": "— The document goes to the client with the same number but updated data. The same goes for a consolidated invoice.\n— The button reads “Send again”.\n— All such orders are collected on the Discrepancies page in Documents.",
+      "important": "— If an item is replaced after sending, even with the same price and quantity, the line “Order changed after sending” appears: send the document again. This works for documents sent after December 23.\n— The document goes to the client with the same number but updated data. The same goes for a consolidated invoice.\n— The button reads “Send again”.\n— All such orders are collected on the Discrepancies page in Documents.",
       "plan": "Any",
       "added": "999"
     },
@@ -94,8 +94,8 @@
       "id": "docs",
       "q": "The Documents section",
       "short": "An overview of invoices and delivery notes. Visible in By invoice mode, and afterwards if documents were issued.",
-      "where": "The Documents icon at the top. The section's main page has tiles:\n1. No invoice: orders without an invoice yet.\n2. Invoices to send: issued but not sent.\n3. Unpaid: unpaid invoices, overdue shown separately.\n4. Paid: money received this month.\n5. Delivery notes, All documents, Discrepancies.\n6. Export is “coming soon”.",
-      "important": "— Tap a tile to open the list. You can collapse clients and search by number or client.\n— Unpaid has filters All, On time, Overdue.\n— A consolidated invoice counts as one item.\n— Orders from before the “Keep records from date” are not included.",
+      "where": "The Documents icon at the top. The section's main page has tiles:\n1. No invoice: clients and their orders without an invoice yet.\n2. Unpaid: unpaid invoices, overdue shown separately.\n3. Paid: payments this month, clients in rows; the previous month below.\n4. All documents: invoices and delivery notes for the month.\nNarrow lines appear above the tiles when there is something to do: Invoices to send and Discrepancies.",
+      "important": "— Tap a tile to open the list. You can collapse clients and search by number or client.\n— No invoice: tap a client to see their orders. Each order has an Invoice button; if a client has two or more orders, there is also a Consolidated invoice button at the bottom.\n— All documents: you can pick the type (invoices or delivery notes).\n— Unpaid has filters All, Not due yet, Overdue.\n— A consolidated invoice counts as one item.\n— Orders from before the “Keep records from date” are not included.",
       "plan": "Any",
       "added": "999"
     },
@@ -119,10 +119,10 @@
     },
     {
       "id": "vat",
-      "q": "VAT in documents (for countries that use VAT)",
-      "short": "If the bakery is a VAT payer, VAT is added to the order total and printed in documents. Sales tax is not supported yet.",
-      "where": "Settings → Business Information → VAT payer, VAT payer since, VAT Rate (%), VAT code.",
-      "important": "— This applies to countries that use VAT. The rate is filled in by country and can be edited. Sales tax (US, Canada) is not supported yet: it works differently, and we are preparing it.\n— New bakeries have VAT payer off: documents without VAT. The document is titled Invoice, with no VAT column or line.\n— When on: prices in the app are entered without VAT, and tax is added on top of the amount after discount. Documents are titled VAT INVOICE and show VAT.\n— VAT payer since: orders dated earlier are without VAT. If empty, VAT always applies.\n— Only the owner can turn VAT payer on or off. The VAT code is needed only when VAT payer is on.\n— An issued document keeps the rate in force when it was issued.",
+      "q": "Tax in documents (VAT, sales tax)",
+      "short": "If the bakery charges tax, it is added to the order total and printed in documents. In VAT countries it is VAT; in the US and Canada it is sales tax (GST/HST in Canada).",
+      "where": "Settings → Business Information → VAT payer (in the US and Canada “I charge tax…”), VAT payer since, VAT Rate (%), VAT code.",
+      "important": "— The rate is filled in by country and can be edited. New bakeries have tax off: documents without tax, titled Invoice, with no tax column or line.\n— When on: prices in the app are entered without tax, and tax is added on top of the amount after discount. In VAT countries documents are titled VAT INVOICE.\n— VAT payer since: orders dated earlier are without tax. If empty, tax always applies.\n— Only the owner can turn tax on or off. The VAT code is needed only when VAT payer is on.\n— An order remembers its own rate. If the rate in settings changes, the owner can tap “Update rate” on an order that has no payment or document. An issued document keeps the rate in force when it was issued.\n— If your country has several rates for food and baked goods, Business Information shows a “Tax by product” list, and a product or packaging with a price has a “Tax rate” field. In an order line you can change the rate by tapping the percentage. Documents show totals for each rate.\n— US and Canada: tax is added on top of the price; mark a non-taxable product in its card. In documents, taxable items are marked “T”. In the client card you can save a “Tax exemption number” (in Canada, the GST/HST number): the app stores and prints it but does not verify it. Documents and emails for the US and Canada are always in English.",
       "plan": "Any",
       "added": "999"
     },

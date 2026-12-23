@@ -5,7 +5,7 @@
    "q": "What is on the “Menu” screen",
    "short": "All your products are here. At the top there is a search by name and a view switch: tiles or cards.",
    "where": "Bottom menu → “Menu”.",
-   "important": "— By default products are shown as tiles: photo, name and price. A red mark on a tile means the recipe is not marked as complete.\n— In card view you also see “Cost / pc”, “Profit / pc” and “Margin”, plus the tags “recipe ✓”, “recipe incomplete” and “no unit set”.\n— Swipe a card left for “Copy” (card view only).\n— New product: the “+” button.\n— The chosen view is remembered.",
+   "important": "— By default products are shown as tiles: photo, name and price. A red mark on a tile means the recipe is not marked as complete.\n— In card view you also see “Cost / pc”, “Margin, 1 pc” and “Margin %”, plus the tags “recipe ✓”, “recipe incomplete” and “no unit set”.\n— Swipe a card left for “Copy” (card view only).\n— New product: the “+” button.\n— The chosen view is remembered.",
    "plan": "Any",
    "added": "999"
   },
@@ -13,8 +13,8 @@
    "id": "add",
    "q": "How to add a product",
    "short": "Fill in the name, sale unit and price and tap “Save”: the recipe appears after that.",
-   "where": "Menu → “+”.\n1. “Add photo” if you like.\n2. Item name.\n3. “Sold by”: “per piece (pcs)” or “by weight (kg)”.\n4. “Sale price”.\n5. “Save”.",
-   "important": "— The recipe and other costs open after saving. After that changes are saved automatically.\n— The unit is a choice of two: pieces or kilograms. Until a unit is chosen, the cards in the list show dashes instead of the cost.\n— The app puts this price into an order when you add the product; you can change it there.",
+   "where": "Menu → “+”.\n1. “Add photo” if you like.\n2. Item name.\n3. “Sold by”: “per piece (pcs)” or “by weight (kg)” (in the US and Canada also “by weight (lb)”).\n4. “Sale price”.\n5. “Save”.",
+   "important": "— The recipe and other costs open after saving. After that changes are saved automatically.\n— The unit is a choice of two (in the US and Canada, of three): pieces, kilograms, pounds. Until a unit is chosen, the cards in the list show dashes instead of the cost.\n— The app puts this price into an order when you add the product; you can change it there.\n— If your country has several tax rates for food and baked goods, the product card (and a packaging item with a price) has a “Tax rate” field. By default it is “Main”: the product follows the order’s rate. Pick another one if this product is taxed differently. In an order the rate comes from the product, and the percentage is set by the order date.",
    "plan": "Any",
    "added": "999"
   },
@@ -22,8 +22,8 @@
    "id": "recipe",
    "q": "How to fill in a recipe",
    "short": "A recipe is a list of ingredients and their quantities for one batch of the product.",
-   "where": "Menu → product → “Recipe (Per Batch)”.\n1. Start typing in the “Ingredient” field and choose from the list. A semi-finished product can be chosen too: it has “(semi-finished item)” in its name.\n2. Enter the quantity (in the unit of the ingredient itself: grams, millilitres, pieces).\n3. Tap “+ Add”.\n4. Tap a row to change its quantity.",
-   "important": "— The ingredient you need is missing: type its name and a green create button appears under the field. The “New ingredient” window opens: name, package price and size, unit.\n— Deleting a recipe row needs the Edit Menu and Recipes and Delete and cancel permissions. Without the first one the recipe is view-only.\n— Each row shows its cost at the current unit price.",
+   "where": "Menu → product → “Recipe (Per Batch)”.\n1. Start typing in the “Ingredient” field and choose from the list. A semi-finished product can be chosen too: it has “(semi-finished item)” in its name.\n2. Enter the quantity (in the unit of the ingredient itself: grams, millilitres, pieces). The unit of the chosen ingredient is shown to the right of the quantity.\n3. Tap “+ Add”.\n4. Tap a row to change its quantity.",
+   "important": "— The ingredient you need is missing: type its name and a green create button appears under the field. The “New ingredient” window opens: name, package price and size, unit.\n— Deleting a recipe row needs the Edit Menu and Recipes and Delete and cancel permissions. Without the first one the recipe is view-only.\n— Each row shows its cost at the current unit price.\n— US and Canada: in the ingredient card you can set “1 cup =” (the app suggests an approximate value by name, and you can edit it). Then in a recipe you can pick “cup”, “tbsp” or “tsp” next to the quantity. Stock and cost are calculated in the ingredient’s unit. If you change “1 cup” later, old recipes are not recalculated: open the row and save it again. Cups and spoons exist only for ingredients, not for semi-finished products.",
    "plan": "Any",
    "added": "999"
   },
@@ -41,7 +41,7 @@
    "q": "“Other costs”: energy, label, delivery",
    "short": "Costs that are not in stock go into the cost as separate items.",
    "where": "Menu → product → “Other costs”.\n1. In the “Name” field choose “Packaging”, “Label”, “Energy”, “Delivery”, “Other” or type your own item.\n2. “Amount”.\n3. “Basis”: per piece (or per kg) or “per batch”.\n4. “+ Add”. Tap a row to change it.",
-   "important": "— “Per piece” is multiplied by the batch size, “per batch” is taken as is.\n— These items are not written off from stock: they only affect the cost.\n— Packaging that should be written off from stock and go into the order is created in Inventory, the “Packaging” tab (see the “Inventory” section). It is not part of a product's cost.",
+   "important": "— “Per piece” is multiplied by the batch size, “per batch” is taken as is.\n— These items are not written off from stock: they only affect the cost.\n— Packaging that should be written off from stock and go into the order is created in Inventory, the “Packaging” tab (see the “Inventory” section). It is not part of a product's cost.\n— These are costs of the product. Delivery to a customer is entered in the order itself, in the “Delivery” field.",
    "plan": "Any",
    "added": "999"
   },
@@ -75,9 +75,9 @@
   {
    "id": "who-sees",
    "q": "Who sees cost and profit",
-   "short": "Cost figures can be hidden from employees. “Profit” and “Margin” in the product card are on Full only.",
+   "short": "Cost figures can be hidden from employees. “Margin, 1 pc”, “Margin %” and “Cost trend” in the product card are on Full only.",
    "where": "Settings → “Team & Access” → employee → the “View Cost and Margin” permission.",
-   "important": "— Without this permission the product card has no “Cost per piece” and “Batch Cost”.\n— “Profit per piece”, “Margin” and “Cost trend” in the product card are shown only on the Full plan and only with this permission.\n— The “Menu” list and the cost of recipe rows are not hidden by this permission yet: if hiding the calculations matters, do not give access to Menu.",
+   "important": "— Without this permission the product card has no “Cost per piece” and “Batch Cost”.\n— “Margin, 1 pc”, “Margin %” and “Cost trend” in the product card are shown only on the Full plan and only with this permission.\n— The “Menu” list and the cost of recipe rows are not hidden by this permission yet: if hiding the calculations matters, do not give access to Menu.",
    "plan": "Any",
    "added": "999"
   },

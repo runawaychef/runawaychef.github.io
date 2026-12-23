@@ -5,7 +5,7 @@
       "q": "What Analytics shows and who can open it",
       "short": "A summary of revenue, customers, products, profitability and ingredient usage. Available on the Full plan.",
       "where": "The Analytics icon at the top. It is visible when the plan includes analytics and the employee has the View Reports and Statistics permission.",
-      "important": "— On Free and Light there is no icon. Plans are described in the Plans section.\n— The Profitability and Ingredients tiles, and profit in Revenue & profit, are visible only to staff who can view costs. Without that, the number of orders is shown instead of profit.\n— The owner grants permissions in the Team section.\n— The permission closes Analytics and the amount in a cancelled order view; it does not limit creating orders.",
+      "important": "— On Free and Light there is no icon. Plans are described in the Plans section.\n— The Profitability and Ingredients tiles, and profit in Revenue & profit, are visible only to staff who can view costs. Without that, the number of orders is shown instead of profit.\n— The owner grants permissions in the Team section. This permission (like Team & Access) cannot be given by another employee, only by the owner.\n— Without it, the Revenue tile on the home screen shows “—” instead of the amount, and only the number of orders for the month is visible.\n— The permission closes Analytics and the amount in a cancelled order view; it does not limit creating orders.",
       "plan": "Full",
       "added": "999"
     },
@@ -23,7 +23,7 @@
       "q": "Revenue and profit",
       "short": "Revenue and profit by month, with the period total and a comparison to the previous one.",
       "where": "The Revenue & profit tile. Periods: 6 mo, 12 mo, Year, All.",
-      "important": "— Bars: green is revenue, gold is profit. Tap a month to highlight it. A table by month and a Total follow.\n— Above the chart is the period total, below it profit and margin. The ▲▼ arrow compares with the same previous period: vs prev. 6 mo, vs last year.\n— Year runs from January to the current month, compared with the same months last year.\n— Profit: order amount after discount, without VAT, minus cost. An item's cost is fixed when the order is created: later price changes do not alter old orders. Materials added to an order by hand also count toward cost. Without the cost permission only revenue is shown.",
+      "important": "— Bars: green is revenue, gold is profit. Tap a month to highlight it. A table by month and a Total follow.\n— Above the chart is the period total, below it profit and margin. The ▲▼ arrow compares with the same previous period: vs prev. 6 mo, vs last year.\n— Year runs from January to the current month, compared with the same months last year.\n— Profit: order amount after discount, without VAT, minus cost. An item's cost is fixed when the order is created: later price changes do not alter old orders. Materials added to an order by hand also count toward cost. Without the cost permission only revenue is shown.\n— Amounts are shown with cents. Revenue is labelled “incl. VAT”, profit “Profit excl. VAT”. If the bakery is not a VAT payer, nothing is said about tax. In the US and Canada the name of your tax stands in place of “VAT”.",
       "plan": "Full",
       "added": "999"
     },
@@ -68,7 +68,7 @@
       "q": "Which orders count, and why numbers differ from other screens",
       "short": "Analytics counts saved, non-cancelled orders by order date, in any status.",
       "where": "Applies on every Analytics page.",
-      "important": "— Not counted: drafts and cancelled orders.\n— An order falls into its month and year by its own date, not the payment date. Payments are not part of analytics.\n— Revenue, Customers and Top products include VAT if the bakery is a VAT payer. Profit and margin are without VAT. Priced materials sold with an order are not part of Top products, so its total can be lower than revenue.\n— So totals can differ from the Documents tiles and the dashboard, which count payments and invoices.\n— In countries without VAT, all amounts are simply without tax.",
+      "important": "— Not counted: drafts and cancelled orders.\n— An order falls into its month and year by its own date, not the payment date. Payments are not part of analytics.\n— Revenue, Customers and Top products include VAT if the bakery is a VAT payer. Profit and margin are without VAT. Priced materials sold with an order are not part of Top products, so its total can be lower than revenue.\n— So totals can differ from the Documents tiles and the dashboard, which count payments and invoices.\n— In countries without VAT, all amounts are simply without tax. In the US and Canada read “VAT” as sales tax (GST/HST in Canada).",
       "plan": "Full",
       "added": "999"
     },
